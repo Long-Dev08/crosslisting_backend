@@ -1,0 +1,1255 @@
+[{
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Albuquerque",
+  "geoLat": 35.084103,
+  "geoLng": -106.650985
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Alexandria",
+  "geoLat": 38.80511,
+  "geoLng": -77.047023
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Anaheim",
+  "geoLat": 33.834752,
+  "geoLng": -117.911732
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Ann Arbor",
+  "geoLat": 42.268157,
+  "geoLng": -83.731229
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Arlington",
+  "geoLat": 32.735582,
+  "geoLng": -97.107119
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Asheville",
+  "geoLat": 35.60095,
+  "geoLng": -82.554016
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Atlanta",
+  "geoLat": 33.748992,
+  "geoLng": -84.390264
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Auburn",
+  "geoLat": 32.609857,
+  "geoLng": -85.480783
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Aurora",
+  "geoLat": 39.740511,
+  "geoLng": -104.830995
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Austin",
+  "geoLat": 30.271129,
+  "geoLng": -97.7437
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Bakersfield",
+  "geoLat": 35.373871,
+  "geoLng": -119.019464
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Baltimore",
+  "geoLat": 39.290882,
+  "geoLng": -76.610759
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Beaverton",
+  "geoLat": 45.487172,
+  "geoLng": -122.80378
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Bellingham",
+  "geoLat": 48.754401,
+  "geoLng": -122.478836
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Berkeley",
+  "geoLat": 37.870839,
+  "geoLng": -122.272863
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Berlin, Germany",
+  "geoLat": 52.51667,
+  "geoLng": 13.38333
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Birmingham",
+  "geoLat": 33.520682,
+  "geoLng": -86.802433
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Bloomington",
+  "geoLat": 39.16704,
+  "geoLng": -86.534288
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Boca Raton",
+  "geoLat": 26.358689,
+  "geoLng": -80.083098
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Boise",
+  "geoLat": 43.616616,
+  "geoLng": -116.200886
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Boston",
+  "geoLat": 42.360253,
+  "geoLng": -71.058291
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Boulder",
+  "geoLat": 40.014986,
+  "geoLng": -105.270545
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Brea",
+  "geoLat": 33.917044,
+  "geoLng": -117.888855
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Buffalo",
+  "geoLat": 42.886717,
+  "geoLng": -78.878392
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "California",
+  "geoLat": 37.0743595873,
+  "geoLng": -119.699375153073
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Camarillo",
+  "geoLat": 34.217637,
+  "geoLng": -119.038354
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Cambridge",
+  "geoLat": 42.3751,
+  "geoLng": -71.105616
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Canton",
+  "geoLat": 40.798546,
+  "geoLng": -81.374951
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Carlsbad",
+  "geoLat": 33.158093,
+  "geoLng": -117.350597
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Chandler",
+  "geoLat": 33.306161,
+  "geoLng": -111.84125
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Charleston",
+  "geoLat": 32.787601,
+  "geoLng": -79.940273
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Charlotte",
+  "geoLat": 35.227209,
+  "geoLng": -80.843083
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Chattanooga",
+  "geoLat": 35.045722,
+  "geoLng": -85.309488
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Chester, New Jersey",
+  "geoLat": 40.784267,
+  "geoLng": -74.696828
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Chicago",
+  "geoLat": 41.875562,
+  "geoLng": -87.624421
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Chico",
+  "geoLat": 39.728495,
+  "geoLng": -121.837478
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Chula Vista",
+  "geoLat": 32.640054,
+  "geoLng": -117.084196
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Cincinnati",
+  "geoLat": 39.101454,
+  "geoLng": -84.51246
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Cleveland",
+  "geoLat": 41.505161,
+  "geoLng": -81.693445
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Colorado Springs",
+  "geoLat": 38.833958,
+  "geoLng": -104.825349
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Columbia",
+  "geoLat": 34.000749,
+  "geoLng": -81.034331
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Columbus",
+  "geoLat": 39.96226,
+  "geoLng": -83.000707
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Concord",
+  "geoLat": 35.409418,
+  "geoLng": -80.580005
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Cornelia",
+  "geoLat": 34.511488,
+  "geoLng": -83.527117
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Corpus Christi",
+  "geoLat": 27.795148,
+  "geoLng": -97.394205
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Corvallis",
+  "geoLat": 44.564566,
+  "geoLng": -123.262044
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Costa Mesa",
+  "geoLat": 33.663339,
+  "geoLng": -117.903317
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Council Bluffs",
+  "geoLat": 41.262128,
+  "geoLng": -95.861391
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Cypress",
+  "geoLat": 29.969112,
+  "geoLng": -95.697169
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Dallas",
+  "geoLat": 32.776272,
+  "geoLng": -96.796856
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Davis",
+  "geoLat": 38.545379,
+  "geoLng": -121.744584
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Dayton",
+  "geoLat": 39.758948,
+  "geoLng": -84.191607
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Decatur",
+  "geoLat": 33.773758,
+  "geoLng": -84.296069
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Denver",
+  "geoLat": 39.739236,
+  "geoLng": -104.984862
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Des Moines",
+  "geoLat": 41.591032,
+  "geoLng": -93.604666
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Detroit",
+  "geoLat": 42.331551,
+  "geoLng": -83.04664
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Durham",
+  "geoLat": 35.996653,
+  "geoLng": -78.901805
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "El Paso",
+  "geoLat": 31.775415,
+  "geoLng": -106.464634
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Eugene",
+  "geoLat": 44.050505,
+  "geoLng": -123.095051
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Everett",
+  "geoLat": 47.967306,
+  "geoLng": -122.2014
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Fayetteville",
+  "geoLat": 35.052576,
+  "geoLng": -78.878292
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Florida",
+  "geoLat": 28.94446470552,
+  "geoLng": -82.033629763236
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Fontana",
+  "geoLat": 34.092234,
+  "geoLng": -117.435048
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Fort Lauderdale, Florida",
+  "geoLat": 26.122308,
+  "geoLng": -80.143379
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Fort Myers",
+  "geoLat": 26.640628,
+  "geoLng": -81.872308
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Fort Worth",
+  "geoLat": 32.753177,
+  "geoLng": -97.332746
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Fresno",
+  "geoLat": 36.739442,
+  "geoLng": -119.784831
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Gainesville",
+  "geoLat": 29.651968,
+  "geoLng": -82.324985
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Garden Grove",
+  "geoLat": 33.774629,
+  "geoLng": -117.946372
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Georgetown",
+  "geoLat": 38.690051,
+  "geoLng": -75.385875
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Gilbert",
+  "geoLat": 33.352763,
+  "geoLng": -111.789037
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Glendale",
+  "geoLat": 33.538686,
+  "geoLng": -112.185994
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Goleta",
+  "geoLat": 34.43583,
+  "geoLng": -119.827639
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Grand Rapids",
+  "geoLat": 42.963241,
+  "geoLng": -85.667864
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Greensboro",
+  "geoLat": 36.072636,
+  "geoLng": -79.791975
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Greenville",
+  "geoLat": 34.851354,
+  "geoLng": -82.398488
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Harrison",
+  "geoLat": 39.254816,
+  "geoLng": -84.805394
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Henderson",
+  "geoLat": 36.030113,
+  "geoLng": -114.982619
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Honolulu",
+  "geoLat": 21.304547,
+  "geoLng": -157.855676
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Houston",
+  "geoLat": 29.758938,
+  "geoLng": -95.367697
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Huntington Beach",
+  "geoLat": 33.678334,
+  "geoLng": -118.000017
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Indianapolis",
+  "geoLat": 39.768333,
+  "geoLng": -86.15835
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Irvine",
+  "geoLat": 33.685697,
+  "geoLng": -117.825982
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Jacksonville",
+  "geoLat": 30.332184,
+  "geoLng": -81.655651
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Jersey City",
+  "geoLat": 40.721568,
+  "geoLng": -74.047455
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Kansas City",
+  "geoLat": 39.100105,
+  "geoLng": -94.578142
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Katy",
+  "geoLat": 29.785785,
+  "geoLng": -95.824396
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Kissimmee",
+  "geoLat": 28.2919,
+  "geoLng": -81.407584
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Knoxville",
+  "geoLat": 35.960395,
+  "geoLng": -83.921026
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Lafayette",
+  "geoLat": 30.22409,
+  "geoLng": -92.019843
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Lake Dallas",
+  "geoLat": 33.119288,
+  "geoLng": -97.025564
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Lakewood",
+  "geoLat": 47.171765,
+  "geoLng": -122.518458
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Lanark Dell, Kentucky",
+  "geoLat": 37.5310880799,
+  "geoLng": -85.2893967376316
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Lancaster",
+  "geoLat": 40.03813,
+  "geoLng": -76.305669
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Lansing, Michigan",
+  "geoLat": 42.733771,
+  "geoLng": -84.555381
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Las Vegas",
+  "geoLat": 36.167256,
+  "geoLng": -115.148516
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Lawrence",
+  "geoLat": 38.971938,
+  "geoLng": -95.23595
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Lexington",
+  "geoLat": 38.046407,
+  "geoLng": -84.497039
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Lincoln",
+  "geoLat": 40.808886,
+  "geoLng": -96.707775
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Long Beach",
+  "geoLat": 33.769016,
+  "geoLng": -118.191604
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Los Angeles, California",
+  "geoLat": 34.053691,
+  "geoLng": -118.242766
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Louisville",
+  "geoLat": 38.254238,
+  "geoLng": -85.759407
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Madison",
+  "geoLat": 43.074761,
+  "geoLng": -89.383761
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Marietta",
+  "geoLat": 33.952847,
+  "geoLng": -84.549615
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "McAllen",
+  "geoLat": 26.204369,
+  "geoLng": -98.230082
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Memphis",
+  "geoLat": 35.149022,
+  "geoLng": -90.051629
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Mesa",
+  "geoLat": 33.415112,
+  "geoLng": -111.831479
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Miami",
+  "geoLat": 25.774173,
+  "geoLng": -80.19362
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Michigan",
+  "geoLat": 44.93374589245,
+  "geoLng": -84.525239999781
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Milwaukee",
+  "geoLat": 43.034993,
+  "geoLng": -87.922497
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Minneapolis",
+  "geoLat": 44.9773,
+  "geoLng": -93.265469
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Modesto",
+  "geoLat": 37.639097,
+  "geoLng": -120.996878
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Moreno Valley",
+  "geoLat": 33.937517,
+  "geoLng": -117.230594
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Mount Pleasant",
+  "geoLat": 43.597646,
+  "geoLng": -84.76685
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Murrieta",
+  "geoLat": 33.560832,
+  "geoLng": -117.210656
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Nashville",
+  "geoLat": 36.162277,
+  "geoLng": -86.774298
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "New City",
+  "geoLat": 41.146992,
+  "geoLng": -73.9903
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "New Orleans",
+  "geoLat": 29.949932,
+  "geoLng": -90.070116
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "New Orleans",
+  "geoLat": 29.949932,
+  "geoLng": -90.070116
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "New York City, New York",
+  "geoLat": 40.7306,
+  "geoLng": -73.9866
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Newark",
+  "geoLat": 40.735657,
+  "geoLng": -74.172367
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Newport Beach",
+  "geoLat": 33.617009,
+  "geoLng": -117.92944
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "North Providence, Rhode Island",
+  "geoLat": 41.8501,
+  "geoLng": -71.46617
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Norwalk",
+  "geoLat": 33.90928,
+  "geoLng": -118.084917
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Oakland",
+  "geoLat": 37.804456,
+  "geoLng": -122.271356
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Ocala, Florida",
+  "geoLat": 29.187199,
+  "geoLng": -82.140092
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Oceanside",
+  "geoLat": 33.19587,
+  "geoLng": -117.379483
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Ohio",
+  "geoLat": 40.4174201146,
+  "geoLng": -82.7114488167578
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Oklahoma City",
+  "geoLat": 35.472989,
+  "geoLng": -97.517054
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Olympia",
+  "geoLat": 47.045102,
+  "geoLng": -122.895008
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Omaha, Nebraska",
+  "geoLat": 41.258746,
+  "geoLng": -95.938376
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Orange",
+  "geoLat": 33.787257,
+  "geoLng": -117.850309
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Orlando",
+  "geoLat": 28.542111,
+  "geoLng": -81.37903
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Oxford, Mississippi",
+  "geoLat": 34.366377,
+  "geoLng": -89.518766
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Oxnard",
+  "geoLat": 34.197631,
+  "geoLng": -119.180382
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Palmdale",
+  "geoLat": 34.579313,
+  "geoLng": -118.117111
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Pasadena",
+  "geoLat": 29.691063,
+  "geoLng": -95.209101
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Peoria",
+  "geoLat": 33.580612,
+  "geoLng": -112.237294
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Philadelphia",
+  "geoLat": 39.952724,
+  "geoLng": -75.163526
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Phoenix",
+  "geoLat": 33.448437,
+  "geoLng": -112.074142
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Pittsburgh, Pennsylvania",
+  "geoLat": 40.441694,
+  "geoLng": -79.990086
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Plano",
+  "geoLat": 33.013676,
+  "geoLng": -96.69251
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Pomona",
+  "geoLat": 34.055381,
+  "geoLng": -117.75175
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Portland",
+  "geoLat": 45.520247,
+  "geoLng": -122.674195
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Portsmouth",
+  "geoLat": 36.84442,
+  "geoLng": -76.3533
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Providence",
+  "geoLat": 41.823989,
+  "geoLng": -71.412834
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Raleigh",
+  "geoLat": 35.780398,
+  "geoLng": -78.639099
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Rancho Cucamonga",
+  "geoLat": 34.103319,
+  "geoLng": -117.575174
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Reading",
+  "geoLat": 40.335345,
+  "geoLng": -75.92795
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Reno",
+  "geoLat": 39.526121,
+  "geoLng": -119.812658
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Richmond",
+  "geoLat": 37.538509,
+  "geoLng": -77.43428
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Riverside",
+  "geoLat": 33.953355,
+  "geoLng": -117.396162
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Rochester",
+  "geoLat": 43.157285,
+  "geoLng": -77.615214
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Roseville",
+  "geoLat": 38.752124,
+  "geoLng": -121.288006
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Round Rock",
+  "geoLat": 30.508592,
+  "geoLng": -97.678806
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Sacramento",
+  "geoLat": 38.581061,
+  "geoLng": -121.493895
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Saint Paul",
+  "geoLat": 44.949749,
+  "geoLng": -93.093103
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Saint Petersburg",
+  "geoLat": 27.77038,
+  "geoLng": -82.669509
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Salem, Oregon",
+  "geoLat": 44.939157,
+  "geoLng": -123.033121
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Salem, South Dakota",
+  "geoLat": 43.724146,
+  "geoLng": -97.388953
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Salt Lake City",
+  "geoLat": 40.75962,
+  "geoLng": -111.886798
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "San Antonio",
+  "geoLat": 29.4246,
+  "geoLng": -98.495141
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "San Bernardino",
+  "geoLat": 34.108345,
+  "geoLng": -117.289765
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "San Diego, California",
+  "geoLat": 32.71742,
+  "geoLng": -117.162773
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "San Francisco",
+  "geoLat": 37.779026,
+  "geoLng": -122.419906
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "San Jose",
+  "geoLat": 37.336191,
+  "geoLng": -121.890583
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "San Luis Obispo",
+  "geoLat": 35.282753,
+  "geoLng": -120.659616
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "San Marcos",
+  "geoLat": 29.882644,
+  "geoLng": -97.940583
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "San Mateo",
+  "geoLat": 37.543968,
+  "geoLng": -122.306678
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Santa Ana",
+  "geoLat": 33.749495,
+  "geoLng": -117.873221
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Santa Barbara",
+  "geoLat": 34.422132,
+  "geoLng": -119.702667
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Santa Clarita",
+  "geoLat": 34.445723,
+  "geoLng": -118.523461
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Santa Cruz",
+  "geoLat": 36.974363,
+  "geoLng": -122.029467
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Santa Monica",
+  "geoLat": 34.01947,
+  "geoLng": -118.491227
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Savannah",
+  "geoLat": 32.080926,
+  "geoLng": -81.091177
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Scottsdale",
+  "geoLat": 33.494219,
+  "geoLng": -111.926018
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Seattle, Washington",
+  "geoLat": 47.603832,
+  "geoLng": -122.330062
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Sheboygan",
+  "geoLat": 43.750828,
+  "geoLng": -87.71453
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Silver Spring",
+  "geoLat": 38.995946,
+  "geoLng": -77.027623
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Simi Valley",
+  "geoLat": 34.26774,
+  "geoLng": -118.753807
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Spokane",
+  "geoLat": 47.657193,
+  "geoLng": -117.423511
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Spring",
+  "geoLat": 30.079883,
+  "geoLng": -95.417255
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Springfield",
+  "geoLat": 37.216678,
+  "geoLng": -93.292037
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "St. Louis",
+  "geoLat": 38.626426,
+  "geoLng": -90.199585
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Sterling Heights, Michigan",
+  "geoLat": 42.580312,
+  "geoLng": -83.030203
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Stockton",
+  "geoLat": 37.957702,
+  "geoLng": -121.29078
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Syracuse",
+  "geoLat": 43.048122,
+  "geoLng": -76.147424
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Tacoma",
+  "geoLat": 47.24958,
+  "geoLng": -122.439875
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Tallahassee",
+  "geoLat": 30.438083,
+  "geoLng": -84.280933
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Tampa",
+  "geoLat": 27.94776,
+  "geoLng": -82.458444
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Temecula",
+  "geoLat": 33.494635,
+  "geoLng": -117.147366
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Tempe",
+  "geoLat": 33.425506,
+  "geoLng": -111.940009
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Texas",
+  "geoLat": 31.8039734986,
+  "geoLng": -98.8223185136653
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Theis Avenue, California",
+  "geoLat": 37.0743595873,
+  "geoLng": -119.699375153073
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Thousand Oaks",
+  "geoLat": 34.170561,
+  "geoLng": -118.837594
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Torrance",
+  "geoLat": 33.835849,
+  "geoLng": -118.340629
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Tucson",
+  "geoLat": 32.222877,
+  "geoLng": -110.974848
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Vancouver",
+  "geoLat": 45.630695,
+  "geoLng": -122.674456
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Ventura",
+  "geoLat": 34.278336,
+  "geoLng": -119.293174
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Virginia Beach",
+  "geoLat": 36.852984,
+  "geoLng": -75.977418
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Waco",
+  "geoLat": 31.549333,
+  "geoLng": -97.14667
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Washington D.C.",
+  "geoLat": 38.895037,
+  "geoLng": -77.036543
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Washington",
+  "geoLat": 48.0250054263,
+  "geoLng": -120.094292506456
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "West Palm Beach",
+  "geoLat": 26.715364,
+  "geoLng": -80.053294
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Westminster",
+  "geoLat": 39.836653,
+  "geoLng": -105.037205
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Whittier",
+  "geoLat": 33.970878,
+  "geoLng": -118.03084
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Wilmington",
+  "geoLat": 39.745947,
+  "geoLng": -75.546589
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Winston-Salem",
+  "geoLat": 36.099813,
+  "geoLng": -80.244052
+}, {
+  "country": "United States",
+  "countryCode": "US",
+  "address": "Other",
+  "geoLat": 39.3812661305678,
+  "geoLng": -97.9222112121185
+}]

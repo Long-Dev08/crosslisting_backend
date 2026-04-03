@@ -1,0 +1,2126 @@
+[
+  {
+    "id": 1,
+    "name": "XXS (00)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 50
+  },
+  {
+    "id": 2,
+    "name": "XS (0-2)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 50
+  },
+  {
+    "id": 3,
+    "name": "S (4-6)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 50
+  },
+  {
+    "id": 4,
+    "name": "M (8-10)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 50
+  },
+  {
+    "id": 5,
+    "name": "L (12-14)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 50
+  },
+  {
+    "id": 6,
+    "name": "XL (16-18)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 50
+  },
+  {
+    "id": 7,
+    "name": "2XL (20-22)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 52
+  },
+  {
+    "id": 8,
+    "name": "XS (30-32)",
+    "itemSizeGroupId": 2,
+    "displayOrder": 50
+  },
+  {
+    "id": 9,
+    "name": "S (34-36)",
+    "itemSizeGroupId": 2,
+    "displayOrder": 50
+  },
+  {
+    "id": 10,
+    "name": "M (38-40)",
+    "itemSizeGroupId": 2,
+    "displayOrder": 50
+  },
+  {
+    "id": 11,
+    "name": "L (42-44)",
+    "itemSizeGroupId": 2,
+    "displayOrder": 50
+  },
+  {
+    "id": 12,
+    "name": "XL (46-48)",
+    "itemSizeGroupId": 2,
+    "displayOrder": 50
+  },
+  {
+    "id": 13,
+    "name": "XXL (50-52)",
+    "itemSizeGroupId": 2,
+    "displayOrder": 50
+  },
+  {
+    "id": 14,
+    "name": "23 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 50
+  },
+  {
+    "id": 15,
+    "name": "24 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 50
+  },
+  {
+    "id": 16,
+    "name": "25 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 50
+  },
+  {
+    "id": 17,
+    "name": "26 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 50
+  },
+  {
+    "id": 18,
+    "name": "27 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 50
+  },
+  {
+    "id": 19,
+    "name": "28 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 50
+  },
+  {
+    "id": 20,
+    "name": "29 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 50
+  },
+  {
+    "id": 21,
+    "name": "30 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 50
+  },
+  {
+    "id": 22,
+    "name": "31 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 50
+  },
+  {
+    "id": 23,
+    "name": "32 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 50
+  },
+  {
+    "id": 24,
+    "name": "33 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 50
+  },
+  {
+    "id": 25,
+    "name": "34 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 50
+  },
+  {
+    "id": 26,
+    "name": "36 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 50
+  },
+  {
+    "id": 27,
+    "name": "38 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 50
+  },
+  {
+    "id": 28,
+    "name": "40 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 50
+  },
+  {
+    "id": 29,
+    "name": "42 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 50
+  },
+  {
+    "id": 30,
+    "name": "44 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 50
+  },
+  {
+    "id": 31,
+    "name": "46 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 50
+  },
+  {
+    "id": 32,
+    "name": "48 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 50
+  },
+  {
+    "id": 33,
+    "name": "50 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 50
+  },
+  {
+    "id": 34,
+    "name": "52 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 50
+  },
+  {
+    "id": 35,
+    "name": "38S",
+    "itemSizeGroupId": 4,
+    "displayOrder": 3
+  },
+  {
+    "id": 36,
+    "name": "40S",
+    "itemSizeGroupId": 4,
+    "displayOrder": 6
+  },
+  {
+    "id": 37,
+    "name": "42S",
+    "itemSizeGroupId": 4,
+    "displayOrder": 9
+  },
+  {
+    "id": 38,
+    "name": "44S",
+    "itemSizeGroupId": 4,
+    "displayOrder": 12
+  },
+  {
+    "id": 39,
+    "name": "48S",
+    "itemSizeGroupId": 4,
+    "displayOrder": 18
+  },
+  {
+    "id": 40,
+    "name": "50S",
+    "itemSizeGroupId": 4,
+    "displayOrder": 21
+  },
+  {
+    "id": 41,
+    "name": "52S",
+    "itemSizeGroupId": 4,
+    "displayOrder": 24
+  },
+  {
+    "id": 42,
+    "name": "54S",
+    "itemSizeGroupId": 4,
+    "displayOrder": 27
+  },
+  {
+    "id": 43,
+    "name": "56S",
+    "itemSizeGroupId": 4,
+    "displayOrder": 30
+  },
+  {
+    "id": 44,
+    "name": "38R",
+    "itemSizeGroupId": 4,
+    "displayOrder": 4
+  },
+  {
+    "id": 45,
+    "name": "40R",
+    "itemSizeGroupId": 4,
+    "displayOrder": 7
+  },
+  {
+    "id": 46,
+    "name": "42R",
+    "itemSizeGroupId": 4,
+    "displayOrder": 10
+  },
+  {
+    "id": 47,
+    "name": "44R",
+    "itemSizeGroupId": 4,
+    "displayOrder": 13
+  },
+  {
+    "id": 48,
+    "name": "48R",
+    "itemSizeGroupId": 4,
+    "displayOrder": 19
+  },
+  {
+    "id": 49,
+    "name": "50R",
+    "itemSizeGroupId": 4,
+    "displayOrder": 22
+  },
+  {
+    "id": 50,
+    "name": "52R",
+    "itemSizeGroupId": 4,
+    "displayOrder": 25
+  },
+  {
+    "id": 51,
+    "name": "54R",
+    "itemSizeGroupId": 4,
+    "displayOrder": 28
+  },
+  {
+    "id": 52,
+    "name": "56R",
+    "itemSizeGroupId": 4,
+    "displayOrder": 31
+  },
+  {
+    "id": 53,
+    "name": "38L",
+    "itemSizeGroupId": 4,
+    "displayOrder": 5
+  },
+  {
+    "id": 54,
+    "name": "40L",
+    "itemSizeGroupId": 4,
+    "displayOrder": 8
+  },
+  {
+    "id": 55,
+    "name": "42L",
+    "itemSizeGroupId": 4,
+    "displayOrder": 11
+  },
+  {
+    "id": 56,
+    "name": "44L",
+    "itemSizeGroupId": 4,
+    "displayOrder": 14
+  },
+  {
+    "id": 57,
+    "name": "48L",
+    "itemSizeGroupId": 4,
+    "displayOrder": 20
+  },
+  {
+    "id": 58,
+    "name": "50L",
+    "itemSizeGroupId": 4,
+    "displayOrder": 23
+  },
+  {
+    "id": 59,
+    "name": "52L",
+    "itemSizeGroupId": 4,
+    "displayOrder": 26
+  },
+  {
+    "id": 60,
+    "name": "54L",
+    "itemSizeGroupId": 4,
+    "displayOrder": 29
+  },
+  {
+    "id": 61,
+    "name": "56L",
+    "itemSizeGroupId": 4,
+    "displayOrder": 32
+  },
+  {
+    "id": 62,
+    "name": "5 (35.5)",
+    "itemSizeGroupId": 5,
+    "displayOrder": 50
+  },
+  {
+    "id": 63,
+    "name": "5.5 (36)",
+    "itemSizeGroupId": 5,
+    "displayOrder": 50
+  },
+  {
+    "id": 64,
+    "name": "6 (36.5)",
+    "itemSizeGroupId": 5,
+    "displayOrder": 50
+  },
+  {
+    "id": 65,
+    "name": "6.5 (37)",
+    "itemSizeGroupId": 5,
+    "displayOrder": 50
+  },
+  {
+    "id": 66,
+    "name": "7 (37.5)",
+    "itemSizeGroupId": 5,
+    "displayOrder": 50
+  },
+  {
+    "id": 67,
+    "name": "7.5 (38)",
+    "itemSizeGroupId": 5,
+    "displayOrder": 50
+  },
+  {
+    "id": 68,
+    "name": "8 (38.5)",
+    "itemSizeGroupId": 5,
+    "displayOrder": 50
+  },
+  {
+    "id": 69,
+    "name": "8.5 (39)",
+    "itemSizeGroupId": 5,
+    "displayOrder": 50
+  },
+  {
+    "id": 70,
+    "name": "9 (39.5)",
+    "itemSizeGroupId": 5,
+    "displayOrder": 50
+  },
+  {
+    "id": 71,
+    "name": "9.5 (40)",
+    "itemSizeGroupId": 5,
+    "displayOrder": 50
+  },
+  {
+    "id": 72,
+    "name": "10 (40.5)",
+    "itemSizeGroupId": 5,
+    "displayOrder": 50
+  },
+  {
+    "id": 73,
+    "name": "10.5 (41)",
+    "itemSizeGroupId": 5,
+    "displayOrder": 50
+  },
+  {
+    "id": 74,
+    "name": "11 (41.5)",
+    "itemSizeGroupId": 5,
+    "displayOrder": 50
+  },
+  {
+    "id": 75,
+    "name": "11.5 (42)",
+    "itemSizeGroupId": 5,
+    "displayOrder": 50
+  },
+  {
+    "id": 76,
+    "name": "12 (42.5)",
+    "itemSizeGroupId": 5,
+    "displayOrder": 50
+  },
+  {
+    "id": 77,
+    "name": "12.5 (45.5)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 50
+  },
+  {
+    "id": 78,
+    "name": "13 (46)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 50
+  },
+  {
+    "id": 79,
+    "name": "13.5 (46.5)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 50
+  },
+  {
+    "id": 80,
+    "name": "14 (47)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 50
+  },
+  {
+    "id": 81,
+    "name": "14.5 (47.5)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 50
+  },
+  {
+    "id": 82,
+    "name": "15 (48)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 50
+  },
+  {
+    "id": 83,
+    "name": "15.5 (48.5)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 50
+  },
+  {
+    "id": 84,
+    "name": "16 (49)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 50
+  },
+  {
+    "id": 85,
+    "name": "3-6 Months",
+    "itemSizeGroupId": 6,
+    "displayOrder": 50
+  },
+  {
+    "id": 86,
+    "name": "6-9 Months",
+    "itemSizeGroupId": 6,
+    "displayOrder": 50
+  },
+  {
+    "id": 87,
+    "name": "9-12 Months",
+    "itemSizeGroupId": 6,
+    "displayOrder": 50
+  },
+  {
+    "id": 88,
+    "name": "Newborn",
+    "itemSizeGroupId": 6,
+    "displayOrder": 46
+  },
+  {
+    "id": 89,
+    "name": "12-18 Months",
+    "itemSizeGroupId": 6,
+    "displayOrder": 50
+  },
+  {
+    "id": 90,
+    "name": "0-3 Months",
+    "itemSizeGroupId": 6,
+    "displayOrder": 47
+  },
+  {
+    "id": 92,
+    "name": "24 Months",
+    "itemSizeGroupId": 6,
+    "displayOrder": 50
+  },
+  {
+    "id": 93,
+    "name": "One Size",
+    "itemSizeGroupId": 6,
+    "displayOrder": 199
+  },
+  {
+    "id": 94,
+    "name": "Not Specified",
+    "itemSizeGroupId": 6,
+    "displayOrder": 200
+  },
+  {
+    "id": 95,
+    "name": "2T",
+    "itemSizeGroupId": 7,
+    "displayOrder": 50
+  },
+  {
+    "id": 96,
+    "name": "3T",
+    "itemSizeGroupId": 7,
+    "displayOrder": 50
+  },
+  {
+    "id": 97,
+    "name": "4T",
+    "itemSizeGroupId": 7,
+    "displayOrder": 50
+  },
+  {
+    "id": 98,
+    "name": "5T",
+    "itemSizeGroupId": 7,
+    "displayOrder": 50
+  },
+  {
+    "id": 99,
+    "name": "One Size",
+    "itemSizeGroupId": 7,
+    "displayOrder": 199
+  },
+  {
+    "id": 100,
+    "name": "Not Specified",
+    "itemSizeGroupId": 7,
+    "displayOrder": 200
+  },
+  {
+    "id": 101,
+    "name": "XS (4-5)",
+    "itemSizeGroupId": 8,
+    "displayOrder": 50
+  },
+  {
+    "id": 102,
+    "name": "S (6-7)",
+    "itemSizeGroupId": 8,
+    "displayOrder": 50
+  },
+  {
+    "id": 103,
+    "name": "M (8)",
+    "itemSizeGroupId": 8,
+    "displayOrder": 50
+  },
+  {
+    "id": 104,
+    "name": "L (10-12)",
+    "itemSizeGroupId": 8,
+    "displayOrder": 50
+  },
+  {
+    "id": 105,
+    "name": "XL (14-16)",
+    "itemSizeGroupId": 8,
+    "displayOrder": 50
+  },
+  {
+    "id": 106,
+    "name": "0",
+    "itemSizeGroupId": 9,
+    "displayOrder": 48
+  },
+  {
+    "id": 107,
+    "name": "1",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 108,
+    "name": "1.5",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 109,
+    "name": "2",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 110,
+    "name": "2.5",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 111,
+    "name": "3",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 112,
+    "name": "3.5",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 113,
+    "name": "4",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 114,
+    "name": "4.5",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 115,
+    "name": "5",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 116,
+    "name": "5.5",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 117,
+    "name": "6",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 118,
+    "name": "6.5",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 119,
+    "name": "7",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 120,
+    "name": "7.5",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 121,
+    "name": "8",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 122,
+    "name": "8.5",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 123,
+    "name": "9",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 124,
+    "name": "9.5",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 125,
+    "name": "10",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 126,
+    "name": "10.5",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 127,
+    "name": "11",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 128,
+    "name": "11.5",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 129,
+    "name": "12",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 130,
+    "name": "12.5",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 131,
+    "name": "13",
+    "itemSizeGroupId": 9,
+    "displayOrder": 50
+  },
+  {
+    "id": 132,
+    "name": "1",
+    "itemSizeGroupId": 10,
+    "displayOrder": 50
+  },
+  {
+    "id": 133,
+    "name": "1.5",
+    "itemSizeGroupId": 10,
+    "displayOrder": 50
+  },
+  {
+    "id": 134,
+    "name": "2",
+    "itemSizeGroupId": 10,
+    "displayOrder": 50
+  },
+  {
+    "id": 135,
+    "name": "2.5",
+    "itemSizeGroupId": 10,
+    "displayOrder": 50
+  },
+  {
+    "id": 136,
+    "name": "3",
+    "itemSizeGroupId": 10,
+    "displayOrder": 50
+  },
+  {
+    "id": 137,
+    "name": "3.5",
+    "itemSizeGroupId": 10,
+    "displayOrder": 50
+  },
+  {
+    "id": 138,
+    "name": "4",
+    "itemSizeGroupId": 10,
+    "displayOrder": 50
+  },
+  {
+    "id": 139,
+    "name": "4.5",
+    "itemSizeGroupId": 10,
+    "displayOrder": 50
+  },
+  {
+    "id": 140,
+    "name": "5",
+    "itemSizeGroupId": 10,
+    "displayOrder": 50
+  },
+  {
+    "id": 141,
+    "name": "5.5",
+    "itemSizeGroupId": 10,
+    "displayOrder": 50
+  },
+  {
+    "id": 142,
+    "name": "6",
+    "itemSizeGroupId": 10,
+    "displayOrder": 50
+  },
+  {
+    "id": 143,
+    "name": "6.5",
+    "itemSizeGroupId": 10,
+    "displayOrder": 50
+  },
+  {
+    "id": 144,
+    "name": "7",
+    "itemSizeGroupId": 10,
+    "displayOrder": 50
+  },
+  {
+    "id": 145,
+    "name": "4 (35)",
+    "itemSizeGroupId": 5,
+    "displayOrder": 49
+  },
+  {
+    "id": 146,
+    "name": "4.5 (35)",
+    "itemSizeGroupId": 5,
+    "displayOrder": 49
+  },
+  {
+    "id": 147,
+    "name": "6 (39)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 49
+  },
+  {
+    "id": 148,
+    "name": "6.5 (39.5)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 49
+  },
+  {
+    "id": 149,
+    "name": "7 (40)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 49
+  },
+  {
+    "id": 150,
+    "name": "7.5 (40.5)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 49
+  },
+  {
+    "id": 151,
+    "name": "8 (41)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 49
+  },
+  {
+    "id": 152,
+    "name": "8.5 (41.5)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 49
+  },
+  {
+    "id": 153,
+    "name": "9 (42)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 49
+  },
+  {
+    "id": 154,
+    "name": "9.5 (42.5)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 49
+  },
+  {
+    "id": 155,
+    "name": "10 (43)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 49
+  },
+  {
+    "id": 156,
+    "name": "10.5 (43.5)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 49
+  },
+  {
+    "id": 157,
+    "name": "11 (44)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 49
+  },
+  {
+    "id": 158,
+    "name": "11.5 (44.5)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 49
+  },
+  {
+    "id": 159,
+    "name": "12 (45)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 49
+  },
+  {
+    "id": 160,
+    "name": "3XL (24-26)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 53
+  },
+  {
+    "id": 161,
+    "name": "4XL (28-30)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 54
+  },
+  {
+    "id": 162,
+    "name": "5XL (32-34)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 55
+  },
+  {
+    "id": 163,
+    "name": "One Size",
+    "itemSizeGroupId": 1,
+    "displayOrder": 199
+  },
+  {
+    "id": 164,
+    "name": "3XL (54-56) ",
+    "itemSizeGroupId": 2,
+    "displayOrder": 50
+  },
+  {
+    "id": 165,
+    "name": "4XL (58-60) ",
+    "itemSizeGroupId": 2,
+    "displayOrder": 50
+  },
+  {
+    "id": 166,
+    "name": "5XL (62-64) ",
+    "itemSizeGroupId": 2,
+    "displayOrder": 50
+  },
+  {
+    "id": 167,
+    "name": "One Size    ",
+    "itemSizeGroupId": 2,
+    "displayOrder": 199
+  },
+  {
+    "id": 168,
+    "name": "2XL (18)",
+    "itemSizeGroupId": 8,
+    "displayOrder": 50
+  },
+  {
+    "id": 169,
+    "name": "One Size",
+    "itemSizeGroupId": 8,
+    "displayOrder": 199
+  },
+  {
+    "id": 170,
+    "name": "32A",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 171,
+    "name": "34A",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 172,
+    "name": "36A",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 173,
+    "name": "38A",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 174,
+    "name": "40A",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 175,
+    "name": "42A",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 176,
+    "name": "44A",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 177,
+    "name": "32B",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 178,
+    "name": "34B",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 179,
+    "name": "36B",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 180,
+    "name": "38B",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 181,
+    "name": "40B",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 182,
+    "name": "42B",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 183,
+    "name": "44B",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 184,
+    "name": "32C",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 185,
+    "name": "34C",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 186,
+    "name": "36C",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 187,
+    "name": "38C",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 188,
+    "name": "40C",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 189,
+    "name": "42C",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 190,
+    "name": "44C",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 191,
+    "name": "32D",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 192,
+    "name": "34D",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 193,
+    "name": "36D",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 194,
+    "name": "38D",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 195,
+    "name": "40D",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 196,
+    "name": "42D",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 197,
+    "name": "44D",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 198,
+    "name": "32E (DD)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 199,
+    "name": "34E (DD)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 200,
+    "name": "36E (DD)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 201,
+    "name": "38E (DD)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 202,
+    "name": "40E (DD)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 203,
+    "name": "42E (DD)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 204,
+    "name": "44E (DD)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 205,
+    "name": "32F (DDD)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 206,
+    "name": "34F (DDD)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 207,
+    "name": "36F (DDD)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 208,
+    "name": "38F (DDD)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 209,
+    "name": "40F (DDD)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 210,
+    "name": "42F (DDD)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 211,
+    "name": "44F (DDD)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 212,
+    "name": "32G (4D)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 213,
+    "name": "34G (4D)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 214,
+    "name": "36G (4D)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 215,
+    "name": "38G (4D)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 216,
+    "name": "40G (4D)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 217,
+    "name": "42G (4D)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 218,
+    "name": "44G (4D)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 219,
+    "name": "32H (5D)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 220,
+    "name": "34H (5D)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 221,
+    "name": "36H (5D)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 222,
+    "name": "38H (5D)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 223,
+    "name": "40H (5D)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 224,
+    "name": "42H (5D)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 225,
+    "name": "44H (5D)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 50
+  },
+  {
+    "id": 226,
+    "name": "36S",
+    "itemSizeGroupId": 4,
+    "displayOrder": 1
+  },
+  {
+    "id": 227,
+    "name": "36R",
+    "itemSizeGroupId": 4,
+    "displayOrder": 2
+  },
+  {
+    "id": 228,
+    "name": "46S",
+    "itemSizeGroupId": 4,
+    "displayOrder": 15
+  },
+  {
+    "id": 229,
+    "name": "46R",
+    "itemSizeGroupId": 4,
+    "displayOrder": 16
+  },
+  {
+    "id": 230,
+    "name": "46L",
+    "itemSizeGroupId": 4,
+    "displayOrder": 17
+  },
+  {
+    "id": 231,
+    "name": "28A",
+    "itemSizeGroupId": 12,
+    "displayOrder": 1
+  },
+  {
+    "id": 232,
+    "name": "28B",
+    "itemSizeGroupId": 12,
+    "displayOrder": 2
+  },
+  {
+    "id": 233,
+    "name": "28C",
+    "itemSizeGroupId": 12,
+    "displayOrder": 3
+  },
+  {
+    "id": 234,
+    "name": "28D",
+    "itemSizeGroupId": 12,
+    "displayOrder": 4
+  },
+  {
+    "id": 235,
+    "name": "28E US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 5
+  },
+  {
+    "id": 236,
+    "name": "28F US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 6
+  },
+  {
+    "id": 237,
+    "name": "28G US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 7
+  },
+  {
+    "id": 238,
+    "name": "28H US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 8
+  },
+  {
+    "id": 239,
+    "name": "28I US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 9
+  },
+  {
+    "id": 240,
+    "name": "28J US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 10
+  },
+  {
+    "id": 241,
+    "name": "28K+ US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 11
+  },
+  {
+    "id": 242,
+    "name": "30A (XX-Small)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 12
+  },
+  {
+    "id": 243,
+    "name": "30B (XX-Small)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 13
+  },
+  {
+    "id": 244,
+    "name": "30C (X-Small)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 14
+  },
+  {
+    "id": 245,
+    "name": "30D (X-Small)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 15
+  },
+  {
+    "id": 246,
+    "name": "30E (30DD US)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 16
+  },
+  {
+    "id": 247,
+    "name": "30F (30DDD US)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 17
+  },
+  {
+    "id": 248,
+    "name": "30G US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 18
+  },
+  {
+    "id": 249,
+    "name": "30H US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 19
+  },
+  {
+    "id": 250,
+    "name": "30I US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 20
+  },
+  {
+    "id": 251,
+    "name": "30J US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 21
+  },
+  {
+    "id": 252,
+    "name": "30K+ US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 22
+  },
+  {
+    "id": 253,
+    "name": "32AA",
+    "itemSizeGroupId": 12,
+    "displayOrder": 23
+  },
+  {
+    "id": 254,
+    "name": "32I US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 51
+  },
+  {
+    "id": 255,
+    "name": "32J US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 52
+  },
+  {
+    "id": 256,
+    "name": "32K+ US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 53
+  },
+  {
+    "id": 257,
+    "name": "34I US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 54
+  },
+  {
+    "id": 258,
+    "name": "34J US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 55
+  },
+  {
+    "id": 259,
+    "name": "34K+ US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 56
+  },
+  {
+    "id": 260,
+    "name": "36I US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 57
+  },
+  {
+    "id": 261,
+    "name": "36J US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 58
+  },
+  {
+    "id": 262,
+    "name": "36K+ US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 59
+  },
+  {
+    "id": 263,
+    "name": "38I US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 60
+  },
+  {
+    "id": 264,
+    "name": "38J US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 61
+  },
+  {
+    "id": 265,
+    "name": "38K+ US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 62
+  },
+  {
+    "id": 266,
+    "name": "40I US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 63
+  },
+  {
+    "id": 267,
+    "name": "40J US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 64
+  },
+  {
+    "id": 268,
+    "name": "40K+ US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 65
+  },
+  {
+    "id": 269,
+    "name": "42I US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 66
+  },
+  {
+    "id": 270,
+    "name": "42J US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 67
+  },
+  {
+    "id": 271,
+    "name": "42K+ US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 68
+  },
+  {
+    "id": 272,
+    "name": "42I US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 69
+  },
+  {
+    "id": 273,
+    "name": "42J US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 70
+  },
+  {
+    "id": 274,
+    "name": "42K+ US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 71
+  },
+  {
+    "id": 275,
+    "name": "46B",
+    "itemSizeGroupId": 12,
+    "displayOrder": 72
+  },
+  {
+    "id": 276,
+    "name": "46C",
+    "itemSizeGroupId": 12,
+    "displayOrder": 73
+  },
+  {
+    "id": 277,
+    "name": "46D",
+    "itemSizeGroupId": 12,
+    "displayOrder": 74
+  },
+  {
+    "id": 278,
+    "name": "46E US (46DD)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 75
+  },
+  {
+    "id": 279,
+    "name": "46F US (46DDD)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 76
+  },
+  {
+    "id": 280,
+    "name": "46G US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 77
+  },
+  {
+    "id": 281,
+    "name": "46H US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 78
+  },
+  {
+    "id": 282,
+    "name": "46I US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 79
+  },
+  {
+    "id": 283,
+    "name": "46J US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 80
+  },
+  {
+    "id": 284,
+    "name": "46K+ US",
+    "itemSizeGroupId": 12,
+    "displayOrder": 81
+  },
+  {
+    "id": 285,
+    "name": "48C",
+    "itemSizeGroupId": 12,
+    "displayOrder": 82
+  },
+  {
+    "id": 286,
+    "name": "48D",
+    "itemSizeGroupId": 12,
+    "displayOrder": 83
+  },
+  {
+    "id": 287,
+    "name": "48E US (48DD)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 84
+  },
+  {
+    "id": 288,
+    "name": "48F US (48DDD)",
+    "itemSizeGroupId": 12,
+    "displayOrder": 85
+  },
+  {
+    "id": 289,
+    "name": "1X (16-18)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 51
+  },
+  {
+    "id": 290,
+    "name": "Petite XXS (00)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 57
+  },
+  {
+    "id": 291,
+    "name": "Petite XS (0-2)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 58
+  },
+  {
+    "id": 292,
+    "name": "Petite S (4-6)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 59
+  },
+  {
+    "id": 293,
+    "name": "Petite M (8-10)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 60
+  },
+  {
+    "id": 294,
+    "name": "Petite L (12-14)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 61
+  },
+  {
+    "id": 295,
+    "name": "Petite XL (16-18)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 62
+  },
+  {
+    "id": 296,
+    "name": "Petite 1X (16-18)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 63
+  },
+  {
+    "id": 297,
+    "name": "Petite 2XL (20-22)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 64
+  },
+  {
+    "id": 298,
+    "name": "Petite 3XL (24-26)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 65
+  },
+  {
+    "id": 299,
+    "name": "Petite 4XL (28-30)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 66
+  },
+  {
+    "id": 300,
+    "name": "Petite 5XL (32-34)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 67
+  },
+  {
+    "id": 301,
+    "name": "Maternity XXS (00)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 68
+  },
+  {
+    "id": 302,
+    "name": "Maternity XS (0-2)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 69
+  },
+  {
+    "id": 303,
+    "name": "Maternity S (4-6)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 70
+  },
+  {
+    "id": 304,
+    "name": "Maternity M (8-10)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 71
+  },
+  {
+    "id": 305,
+    "name": "Maternity L (12-14)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 72
+  },
+  {
+    "id": 306,
+    "name": "Maternity XL (16-18)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 73
+  },
+  {
+    "id": 307,
+    "name": "Maternity 1X (16-18)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 74
+  },
+  {
+    "id": 308,
+    "name": "Maternity 2XL (20-22)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 75
+  },
+  {
+    "id": 309,
+    "name": "Maternity 3XL (24-26)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 76
+  },
+  {
+    "id": 310,
+    "name": "Maternity 4XL (28-30)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 77
+  },
+  {
+    "id": 311,
+    "name": "Maternity 5XL (32-34)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 78
+  },
+  {
+    "id": 312,
+    "name": "Tall XXS (00)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 79
+  },
+  {
+    "id": 313,
+    "name": "Tall XS (0-2)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 80
+  },
+  {
+    "id": 314,
+    "name": "Tall S (4-6)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 81
+  },
+  {
+    "id": 315,
+    "name": "Tall M (8-10)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 82
+  },
+  {
+    "id": 316,
+    "name": "Tall L (12-14)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 83
+  },
+  {
+    "id": 317,
+    "name": "Tall XL (16-18)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 84
+  },
+  {
+    "id": 318,
+    "name": "Tall 1X (16-18)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 85
+  },
+  {
+    "id": 319,
+    "name": "Tall 2XL (20-22)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 86
+  },
+  {
+    "id": 320,
+    "name": "Tall 3XL (24-26)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 87
+  },
+  {
+    "id": 321,
+    "name": "Tall 4XL (28-30)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 88
+  },
+  {
+    "id": 322,
+    "name": "Tall 5XL (32-34)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 89
+  },
+  {
+    "id": 323,
+    "name": "12.5 (43)",
+    "itemSizeGroupId": 5,
+    "displayOrder": 51
+  },
+  {
+    "id": 324,
+    "name": "13 (43.5)",
+    "itemSizeGroupId": 5,
+    "displayOrder": 52
+  },
+  {
+    "id": 325,
+    "name": "13.5 (44)",
+    "itemSizeGroupId": 5,
+    "displayOrder": 53
+  },
+  {
+    "id": 326,
+    "name": "14 & Up (44.5)",
+    "itemSizeGroupId": 5,
+    "displayOrder": 54
+  },
+  {
+    "id": 327,
+    "name": "54 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 51
+  },
+  {
+    "id": 328,
+    "name": "56 in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 52
+  },
+  {
+    "id": 329,
+    "name": "58+ in.",
+    "itemSizeGroupId": 3,
+    "displayOrder": 53
+  },
+  {
+    "id": 330,
+    "name": "34R",
+    "itemSizeGroupId": 4,
+    "displayOrder": 0
+  },
+  {
+    "id": 331,
+    "name": "35R",
+    "itemSizeGroupId": 4,
+    "displayOrder": 0
+  },
+  {
+    "id": 332,
+    "name": "Tall 4XL (58-60)",
+    "itemSizeGroupId": 2,
+    "displayOrder": 79
+  },
+  {
+    "id": 333,
+    "name": "Tall 5XL (62-64)",
+    "itemSizeGroupId": 2,
+    "displayOrder": 80
+  },
+  {
+    "id": 334,
+    "name": "5 (38)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 47
+  },
+  {
+    "id": 335,
+    "name": "5.5 (38.5)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 48
+  },
+  {
+    "id": 336,
+    "name": "17 (49.5)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 51
+  },
+  {
+    "id": 337,
+    "name": "18 (50)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 52
+  },
+  {
+    "id": 338,
+    "name": "19 (50.5)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 53
+  },
+  {
+    "id": 339,
+    "name": "20 (51)",
+    "itemSizeGroupId": 11,
+    "displayOrder": 54
+  },
+  {
+    "id": 340,
+    "name": "Tall M",
+    "itemSizeGroupId": 2,
+    "displayOrder": 51
+  },
+  {
+    "id": 341,
+    "name": "Tall L",
+    "itemSizeGroupId": 2,
+    "displayOrder": 52
+  },
+  {
+    "id": 342,
+    "name": "Tall XL",
+    "itemSizeGroupId": 2,
+    "displayOrder": 53
+  },
+  {
+    "id": 343,
+    "name": "Tall XXL",
+    "itemSizeGroupId": 2,
+    "displayOrder": 54
+  },
+  {
+    "id": 344,
+    "name": "Tall XXXL+",
+    "itemSizeGroupId": 2,
+    "displayOrder": 55
+  },
+  {
+    "id": 345,
+    "name": "Big 1X",
+    "itemSizeGroupId": 2,
+    "displayOrder": 56
+  },
+  {
+    "id": 346,
+    "name": "Big 2X",
+    "itemSizeGroupId": 2,
+    "displayOrder": 57
+  },
+  {
+    "id": 347,
+    "name": "Big 3X",
+    "itemSizeGroupId": 2,
+    "displayOrder": 58
+  },
+  {
+    "id": 348,
+    "name": "Big 4X+",
+    "itemSizeGroupId": 2,
+    "displayOrder": 59
+  },
+  {
+    "id": 349,
+    "name": "0.5",
+    "itemSizeGroupId": 9,
+    "displayOrder": 49
+  },
+  {
+    "id": 350,
+    "name": "13.5",
+    "itemSizeGroupId": 9,
+    "displayOrder": 51
+  },
+  {
+    "id": 351,
+    "name": "Juniors: XS (0-1)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 90
+  },
+  {
+    "id": 352,
+    "name": "Juniors: S (3-5)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 91
+  },
+  {
+    "id": 353,
+    "name": "Juniors: M (7-9)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 92
+  },
+  {
+    "id": 354,
+    "name": "Juniors: L (11-13)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 93
+  },
+  {
+    "id": 355,
+    "name": "Juniors: XL (15-17)",
+    "itemSizeGroupId": 1,
+    "displayOrder": 94
+  }
+]

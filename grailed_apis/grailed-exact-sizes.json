@@ -1,0 +1,1417 @@
+{
+    "tops": [
+        {
+            "name": "S/M/L",
+            "exact_sizes": [
+                {
+                    "size_id": "universal_xxs",
+                    "display_size": "XXS"
+                },
+                {
+                    "size_id": "universal_xs",
+                    "display_size": "XS"
+                },
+                {
+                    "size_id": "universal_s",
+                    "display_size": "S"
+                },
+                {
+                    "size_id": "universal_m",
+                    "display_size": "M"
+                },
+                {
+                    "size_id": "universal_l",
+                    "display_size": "L"
+                },
+                {
+                    "size_id": "universal_xl",
+                    "display_size": "XL"
+                },
+                {
+                    "size_id": "universal_xxl",
+                    "display_size": "XXL"
+                },
+                {
+                    "size_id": "universal_3xl",
+                    "display_size": "3XL"
+                },
+                {
+                    "size_id": "universal_4xl",
+                    "display_size": "4XL"
+                },
+                {
+                    "size_id": "universal_os",
+                    "display_size": "ONE SIZE"
+                }
+            ]
+        },
+        {
+            "name": "US",
+            "exact_sizes": [
+                {
+                    "size_id": "us_00",
+                    "display_size": "00"
+                },
+                {
+                    "size_id": "us_0",
+                    "display_size": "0"
+                },
+                {
+                    "size_id": "us_2",
+                    "display_size": "2"
+                },
+                {
+                    "size_id": "us_4",
+                    "display_size": "4"
+                },
+                {
+                    "size_id": "us_6",
+                    "display_size": "6"
+                },
+                {
+                    "size_id": "us_8",
+                    "display_size": "8"
+                },
+                {
+                    "size_id": "us_10",
+                    "display_size": "10"
+                },
+                {
+                    "size_id": "us_12",
+                    "display_size": "12"
+                },
+                {
+                    "size_id": "us_14",
+                    "display_size": "14"
+                },
+                {
+                    "size_id": "us_16",
+                    "display_size": "16"
+                },
+                {
+                    "size_id": "us_18",
+                    "display_size": "18"
+                },
+                {
+                    "size_id": "us_20",
+                    "display_size": "20"
+                },
+                {
+                    "size_id": "us_22",
+                    "display_size": "22"
+                },
+                {
+                    "size_id": "us_24",
+                    "display_size": "24"
+                },
+                {
+                    "size_id": "us_26",
+                    "display_size": "26"
+                }
+            ]
+        },
+        {
+            "name": "IT",
+            "exact_sizes": [
+                {
+                    "size_id": "it_34",
+                    "display_size": "34"
+                },
+                {
+                    "size_id": "it_36",
+                    "display_size": "36"
+                },
+                {
+                    "size_id": "it_38",
+                    "display_size": "38"
+                },
+                {
+                    "size_id": "it_40",
+                    "display_size": "40"
+                },
+                {
+                    "size_id": "it_42",
+                    "display_size": "42"
+                },
+                {
+                    "size_id": "it_44",
+                    "display_size": "44"
+                },
+                {
+                    "size_id": "it_46",
+                    "display_size": "46"
+                },
+                {
+                    "size_id": "it_48",
+                    "display_size": "48"
+                },
+                {
+                    "size_id": "it_50",
+                    "display_size": "50"
+                },
+                {
+                    "size_id": "it_52",
+                    "display_size": "52"
+                },
+                {
+                    "size_id": "it_54",
+                    "display_size": "54"
+                }
+            ]
+        },
+        {
+            "name": "UK",
+            "exact_sizes": [
+                {
+                    "size_id": "uk_2",
+                    "display_size": "2"
+                },
+                {
+                    "size_id": "uk_4",
+                    "display_size": "4"
+                },
+                {
+                    "size_id": "uk_6",
+                    "display_size": "6"
+                },
+                {
+                    "size_id": "uk_8",
+                    "display_size": "8"
+                },
+                {
+                    "size_id": "uk_10",
+                    "display_size": "10"
+                },
+                {
+                    "size_id": "uk_12",
+                    "display_size": "12"
+                },
+                {
+                    "size_id": "uk_14",
+                    "display_size": "14"
+                },
+                {
+                    "size_id": "uk_16",
+                    "display_size": "16"
+                },
+                {
+                    "size_id": "uk_18",
+                    "display_size": "18"
+                },
+                {
+                    "size_id": "uk_20",
+                    "display_size": "20"
+                },
+                {
+                    "size_id": "uk_22",
+                    "display_size": "22"
+                },
+                {
+                    "size_id": "uk_24",
+                    "display_size": "24"
+                },
+                {
+                    "size_id": "uk_26",
+                    "display_size": "26"
+                },
+                {
+                    "size_id": "uk_28",
+                    "display_size": "28"
+                },
+                {
+                    "size_id": "uk_30",
+                    "display_size": "30"
+                }
+            ]
+        },
+        {
+            "name": "FR",
+            "exact_sizes": [
+                {
+                    "size_id": "fr_32",
+                    "display_size": "32"
+                },
+                {
+                    "size_id": "fr_34",
+                    "display_size": "34"
+                },
+                {
+                    "size_id": "fr_36",
+                    "display_size": "36"
+                },
+                {
+                    "size_id": "fr_38",
+                    "display_size": "38"
+                },
+                {
+                    "size_id": "fr_40",
+                    "display_size": "40"
+                },
+                {
+                    "size_id": "fr_42",
+                    "display_size": "42"
+                },
+                {
+                    "size_id": "fr_44",
+                    "display_size": "44"
+                },
+                {
+                    "size_id": "fr_46",
+                    "display_size": "46"
+                },
+                {
+                    "size_id": "fr_48",
+                    "display_size": "48"
+                }
+            ]
+        }
+    ],
+    "bottoms": [
+        {
+            "name": "Inches",
+            "exact_sizes": [
+                {
+                    "size_id": "universal_22",
+                    "display_size": "22\""
+                },
+                {
+                    "size_id": "universal_23",
+                    "display_size": "23\""
+                },
+                {
+                    "size_id": "universal_24",
+                    "display_size": "24\""
+                },
+                {
+                    "size_id": "universal_25",
+                    "display_size": "25\""
+                },
+                {
+                    "size_id": "universal_26",
+                    "display_size": "26\""
+                },
+                {
+                    "size_id": "universal_27",
+                    "display_size": "27\""
+                },
+                {
+                    "size_id": "universal_28",
+                    "display_size": "28\""
+                },
+                {
+                    "size_id": "universal_29",
+                    "display_size": "29\""
+                },
+                {
+                    "size_id": "universal_30",
+                    "display_size": "30\""
+                },
+                {
+                    "size_id": "universal_31",
+                    "display_size": "31\""
+                },
+                {
+                    "size_id": "universal_32",
+                    "display_size": "32\""
+                },
+                {
+                    "size_id": "universal_33",
+                    "display_size": "33\""
+                },
+                {
+                    "size_id": "universal_34",
+                    "display_size": "34\""
+                },
+                {
+                    "size_id": "universal_35",
+                    "display_size": "35\""
+                },
+                {
+                    "size_id": "universal_36",
+                    "display_size": "36\""
+                },
+                {
+                    "size_id": "universal_37",
+                    "display_size": "37\""
+                },
+                {
+                    "size_id": "universal_38",
+                    "display_size": "38\""
+                },
+                {
+                    "size_id": "universal_39",
+                    "display_size": "39\""
+                },
+                {
+                    "size_id": "universal_40",
+                    "display_size": "40\""
+                },
+                {
+                    "size_id": "universal_41",
+                    "display_size": "41\""
+                },
+                {
+                    "size_id": "universal_42",
+                    "display_size": "42\""
+                }
+            ]
+        },
+        {
+            "name": "US",
+            "exact_sizes": [
+                {
+                    "size_id": "us_00",
+                    "display_size": "00"
+                },
+                {
+                    "size_id": "us_0",
+                    "display_size": "0"
+                },
+                {
+                    "size_id": "us_2",
+                    "display_size": "2"
+                },
+                {
+                    "size_id": "us_4",
+                    "display_size": "4"
+                },
+                {
+                    "size_id": "us_6",
+                    "display_size": "6"
+                },
+                {
+                    "size_id": "us_8",
+                    "display_size": "8"
+                },
+                {
+                    "size_id": "us_10",
+                    "display_size": "10"
+                },
+                {
+                    "size_id": "us_12",
+                    "display_size": "12"
+                },
+                {
+                    "size_id": "us_14",
+                    "display_size": "14"
+                },
+                {
+                    "size_id": "us_16",
+                    "display_size": "16"
+                },
+                {
+                    "size_id": "us_18",
+                    "display_size": "18"
+                },
+                {
+                    "size_id": "us_20",
+                    "display_size": "20"
+                }
+            ]
+        },
+        {
+            "name": "IT",
+            "exact_sizes": [
+                {
+                    "size_id": "it_34",
+                    "display_size": "34"
+                },
+                {
+                    "size_id": "it_36",
+                    "display_size": "36"
+                },
+                {
+                    "size_id": "it_38",
+                    "display_size": "38"
+                },
+                {
+                    "size_id": "it_40",
+                    "display_size": "40"
+                },
+                {
+                    "size_id": "it_42",
+                    "display_size": "42"
+                },
+                {
+                    "size_id": "it_44",
+                    "display_size": "44"
+                },
+                {
+                    "size_id": "it_46",
+                    "display_size": "46"
+                },
+                {
+                    "size_id": "it_48",
+                    "display_size": "48"
+                },
+                {
+                    "size_id": "it_50",
+                    "display_size": "50"
+                },
+                {
+                    "size_id": "it_52",
+                    "display_size": "52"
+                }
+            ]
+        },
+        {
+            "name": "UK",
+            "exact_sizes": [
+                {
+                    "size_id": "uk_2",
+                    "display_size": "2"
+                },
+                {
+                    "size_id": "uk_4",
+                    "display_size": "4"
+                },
+                {
+                    "size_id": "uk_6",
+                    "display_size": "6"
+                },
+                {
+                    "size_id": "uk_8",
+                    "display_size": "8"
+                },
+                {
+                    "size_id": "uk_10",
+                    "display_size": "10"
+                },
+                {
+                    "size_id": "uk_12",
+                    "display_size": "12"
+                },
+                {
+                    "size_id": "uk_14",
+                    "display_size": "14"
+                },
+                {
+                    "size_id": "uk_16",
+                    "display_size": "16"
+                },
+                {
+                    "size_id": "uk_18",
+                    "display_size": "18"
+                },
+                {
+                    "size_id": "uk_20",
+                    "display_size": "20"
+                },
+                {
+                    "size_id": "uk_22",
+                    "display_size": "22"
+                },
+                {
+                    "size_id": "uk_24",
+                    "display_size": "24"
+                }
+            ]
+        },
+        {
+            "name": "FR",
+            "exact_sizes": [
+                {
+                    "size_id": "fr_32",
+                    "display_size": "32"
+                },
+                {
+                    "size_id": "fr_34",
+                    "display_size": "34"
+                },
+                {
+                    "size_id": "fr_36",
+                    "display_size": "36"
+                },
+                {
+                    "size_id": "fr_38",
+                    "display_size": "38"
+                },
+                {
+                    "size_id": "fr_40",
+                    "display_size": "40"
+                },
+                {
+                    "size_id": "fr_42",
+                    "display_size": "42"
+                },
+                {
+                    "size_id": "fr_44",
+                    "display_size": "44"
+                },
+                {
+                    "size_id": "fr_46",
+                    "display_size": "46"
+                },
+                {
+                    "size_id": "fr_48",
+                    "display_size": "48"
+                },
+                {
+                    "size_id": "fr_50",
+                    "display_size": "50"
+                }
+            ]
+        }
+    ],
+    "outerwear": [
+        {
+            "name": "S/M/L",
+            "exact_sizes": [
+                {
+                    "size_id": "universal_xxs",
+                    "display_size": "XXS"
+                },
+                {
+                    "size_id": "universal_xs",
+                    "display_size": "XS"
+                },
+                {
+                    "size_id": "universal_s",
+                    "display_size": "S"
+                },
+                {
+                    "size_id": "universal_m",
+                    "display_size": "M"
+                },
+                {
+                    "size_id": "universal_l",
+                    "display_size": "L"
+                },
+                {
+                    "size_id": "universal_xl",
+                    "display_size": "XL"
+                },
+                {
+                    "size_id": "universal_xxl",
+                    "display_size": "XXL"
+                },
+                {
+                    "size_id": "universal_3xl",
+                    "display_size": "3XL"
+                },
+                {
+                    "size_id": "universal_4xl",
+                    "display_size": "4XL"
+                },
+                {
+                    "size_id": "universal_os",
+                    "display_size": "ONE SIZE"
+                }
+            ]
+        },
+        {
+            "name": "US",
+            "exact_sizes": [
+                {
+                    "size_id": "us_00",
+                    "display_size": "00"
+                },
+                {
+                    "size_id": "us_0",
+                    "display_size": "0"
+                },
+                {
+                    "size_id": "us_2",
+                    "display_size": "2"
+                },
+                {
+                    "size_id": "us_4",
+                    "display_size": "4"
+                },
+                {
+                    "size_id": "us_6",
+                    "display_size": "6"
+                },
+                {
+                    "size_id": "us_8",
+                    "display_size": "8"
+                },
+                {
+                    "size_id": "us_10",
+                    "display_size": "10"
+                },
+                {
+                    "size_id": "us_12",
+                    "display_size": "12"
+                },
+                {
+                    "size_id": "us_14",
+                    "display_size": "14"
+                },
+                {
+                    "size_id": "us_16",
+                    "display_size": "16"
+                },
+                {
+                    "size_id": "us_18",
+                    "display_size": "18"
+                },
+                {
+                    "size_id": "us_20",
+                    "display_size": "20"
+                },
+                {
+                    "size_id": "us_22",
+                    "display_size": "22"
+                },
+                {
+                    "size_id": "us_24",
+                    "display_size": "24"
+                },
+                {
+                    "size_id": "us_26",
+                    "display_size": "26"
+                }
+            ]
+        },
+        {
+            "name": "IT",
+            "exact_sizes": [
+                {
+                    "size_id": "it_34",
+                    "display_size": "34"
+                },
+                {
+                    "size_id": "it_36",
+                    "display_size": "36"
+                },
+                {
+                    "size_id": "it_38",
+                    "display_size": "38"
+                },
+                {
+                    "size_id": "it_40",
+                    "display_size": "40"
+                },
+                {
+                    "size_id": "it_42",
+                    "display_size": "42"
+                },
+                {
+                    "size_id": "it_44",
+                    "display_size": "44"
+                },
+                {
+                    "size_id": "it_46",
+                    "display_size": "46"
+                },
+                {
+                    "size_id": "it_48",
+                    "display_size": "48"
+                },
+                {
+                    "size_id": "it_50",
+                    "display_size": "50"
+                },
+                {
+                    "size_id": "it_52",
+                    "display_size": "52"
+                },
+                {
+                    "size_id": "it_54",
+                    "display_size": "54"
+                }
+            ]
+        },
+        {
+            "name": "UK",
+            "exact_sizes": [
+                {
+                    "size_id": "uk_2",
+                    "display_size": "2"
+                },
+                {
+                    "size_id": "uk_4",
+                    "display_size": "4"
+                },
+                {
+                    "size_id": "uk_6",
+                    "display_size": "6"
+                },
+                {
+                    "size_id": "uk_8",
+                    "display_size": "8"
+                },
+                {
+                    "size_id": "uk_10",
+                    "display_size": "10"
+                },
+                {
+                    "size_id": "uk_12",
+                    "display_size": "12"
+                },
+                {
+                    "size_id": "uk_14",
+                    "display_size": "14"
+                },
+                {
+                    "size_id": "uk_16",
+                    "display_size": "16"
+                },
+                {
+                    "size_id": "uk_18",
+                    "display_size": "18"
+                },
+                {
+                    "size_id": "uk_20",
+                    "display_size": "20"
+                },
+                {
+                    "size_id": "uk_22",
+                    "display_size": "22"
+                },
+                {
+                    "size_id": "uk_24",
+                    "display_size": "24"
+                },
+                {
+                    "size_id": "uk_26",
+                    "display_size": "26"
+                },
+                {
+                    "size_id": "uk_28",
+                    "display_size": "28"
+                },
+                {
+                    "size_id": "uk_30",
+                    "display_size": "30"
+                }
+            ]
+        },
+        {
+            "name": "FR",
+            "exact_sizes": [
+                {
+                    "size_id": "fr_32",
+                    "display_size": "32"
+                },
+                {
+                    "size_id": "fr_34",
+                    "display_size": "34"
+                },
+                {
+                    "size_id": "fr_36",
+                    "display_size": "36"
+                },
+                {
+                    "size_id": "fr_38",
+                    "display_size": "38"
+                },
+                {
+                    "size_id": "fr_40",
+                    "display_size": "40"
+                },
+                {
+                    "size_id": "fr_42",
+                    "display_size": "42"
+                },
+                {
+                    "size_id": "fr_44",
+                    "display_size": "44"
+                },
+                {
+                    "size_id": "fr_46",
+                    "display_size": "46"
+                },
+                {
+                    "size_id": "fr_48",
+                    "display_size": "48"
+                }
+            ]
+        }
+    ],
+    "dresses": [
+        {
+            "name": "S/M/L",
+            "exact_sizes": [
+                {
+                    "size_id": "universal_xxs",
+                    "display_size": "XXS"
+                },
+                {
+                    "size_id": "universal_xs",
+                    "display_size": "XS"
+                },
+                {
+                    "size_id": "universal_s",
+                    "display_size": "S"
+                },
+                {
+                    "size_id": "universal_m",
+                    "display_size": "M"
+                },
+                {
+                    "size_id": "universal_l",
+                    "display_size": "L"
+                },
+                {
+                    "size_id": "universal_xl",
+                    "display_size": "XL"
+                },
+                {
+                    "size_id": "universal_xxl",
+                    "display_size": "XXL"
+                },
+                {
+                    "size_id": "universal_3xl",
+                    "display_size": "3XL"
+                },
+                {
+                    "size_id": "universal_4xl",
+                    "display_size": "4XL"
+                },
+                {
+                    "size_id": "universal_os",
+                    "display_size": "ONE SIZE"
+                }
+            ]
+        },
+        {
+            "name": "US",
+            "exact_sizes": [
+                {
+                    "size_id": "us_00",
+                    "display_size": "00"
+                },
+                {
+                    "size_id": "us_0",
+                    "display_size": "0"
+                },
+                {
+                    "size_id": "us_2",
+                    "display_size": "2"
+                },
+                {
+                    "size_id": "us_4",
+                    "display_size": "4"
+                },
+                {
+                    "size_id": "us_6",
+                    "display_size": "6"
+                },
+                {
+                    "size_id": "us_8",
+                    "display_size": "8"
+                },
+                {
+                    "size_id": "us_10",
+                    "display_size": "10"
+                },
+                {
+                    "size_id": "us_12",
+                    "display_size": "12"
+                },
+                {
+                    "size_id": "us_14",
+                    "display_size": "14"
+                },
+                {
+                    "size_id": "us_16",
+                    "display_size": "16"
+                },
+                {
+                    "size_id": "us_18",
+                    "display_size": "18"
+                },
+                {
+                    "size_id": "us_20",
+                    "display_size": "20"
+                },
+                {
+                    "size_id": "us_22",
+                    "display_size": "22"
+                },
+                {
+                    "size_id": "us_24",
+                    "display_size": "24"
+                },
+                {
+                    "size_id": "us_26",
+                    "display_size": "26"
+                }
+            ]
+        },
+        {
+            "name": "IT",
+            "exact_sizes": [
+                {
+                    "size_id": "it_34",
+                    "display_size": "34"
+                },
+                {
+                    "size_id": "it_36",
+                    "display_size": "36"
+                },
+                {
+                    "size_id": "it_38",
+                    "display_size": "38"
+                },
+                {
+                    "size_id": "it_40",
+                    "display_size": "40"
+                },
+                {
+                    "size_id": "it_42",
+                    "display_size": "42"
+                },
+                {
+                    "size_id": "it_44",
+                    "display_size": "44"
+                },
+                {
+                    "size_id": "it_46",
+                    "display_size": "46"
+                },
+                {
+                    "size_id": "it_48",
+                    "display_size": "48"
+                },
+                {
+                    "size_id": "it_50",
+                    "display_size": "50"
+                },
+                {
+                    "size_id": "it_52",
+                    "display_size": "52"
+                },
+                {
+                    "size_id": "it_54",
+                    "display_size": "54"
+                }
+            ]
+        },
+        {
+            "name": "UK",
+            "exact_sizes": [
+                {
+                    "size_id": "uk_2",
+                    "display_size": "2"
+                },
+                {
+                    "size_id": "uk_4",
+                    "display_size": "4"
+                },
+                {
+                    "size_id": "uk_6",
+                    "display_size": "6"
+                },
+                {
+                    "size_id": "uk_8",
+                    "display_size": "8"
+                },
+                {
+                    "size_id": "uk_10",
+                    "display_size": "10"
+                },
+                {
+                    "size_id": "uk_12",
+                    "display_size": "12"
+                },
+                {
+                    "size_id": "uk_14",
+                    "display_size": "14"
+                },
+                {
+                    "size_id": "uk_16",
+                    "display_size": "16"
+                },
+                {
+                    "size_id": "uk_18",
+                    "display_size": "18"
+                },
+                {
+                    "size_id": "uk_20",
+                    "display_size": "20"
+                },
+                {
+                    "size_id": "uk_22",
+                    "display_size": "22"
+                },
+                {
+                    "size_id": "uk_24",
+                    "display_size": "24"
+                },
+                {
+                    "size_id": "uk_26",
+                    "display_size": "26"
+                },
+                {
+                    "size_id": "uk_28",
+                    "display_size": "28"
+                },
+                {
+                    "size_id": "uk_30",
+                    "display_size": "30"
+                }
+            ]
+        },
+        {
+            "name": "FR",
+            "exact_sizes": [
+                {
+                    "size_id": "fr_32",
+                    "display_size": "32"
+                },
+                {
+                    "size_id": "fr_34",
+                    "display_size": "34"
+                },
+                {
+                    "size_id": "fr_36",
+                    "display_size": "36"
+                },
+                {
+                    "size_id": "fr_38",
+                    "display_size": "38"
+                },
+                {
+                    "size_id": "fr_40",
+                    "display_size": "40"
+                },
+                {
+                    "size_id": "fr_42",
+                    "display_size": "42"
+                },
+                {
+                    "size_id": "fr_44",
+                    "display_size": "44"
+                },
+                {
+                    "size_id": "fr_46",
+                    "display_size": "46"
+                },
+                {
+                    "size_id": "fr_48",
+                    "display_size": "48"
+                }
+            ]
+        }
+    ],
+    "footwear": [
+        {
+            "name": "US",
+            "exact_sizes": [
+                {
+                    "size_id": "us_4",
+                    "display_size": "4"
+                },
+                {
+                    "size_id": "us_4-5",
+                    "display_size": "4.5"
+                },
+                {
+                    "size_id": "us_5",
+                    "display_size": "5"
+                },
+                {
+                    "size_id": "us_5-5",
+                    "display_size": "5.5"
+                },
+                {
+                    "size_id": "us_6",
+                    "display_size": "6"
+                },
+                {
+                    "size_id": "us_6-5",
+                    "display_size": "6.5"
+                },
+                {
+                    "size_id": "us_7",
+                    "display_size": "7"
+                },
+                {
+                    "size_id": "us_7-5",
+                    "display_size": "7.5"
+                },
+                {
+                    "size_id": "us_8",
+                    "display_size": "8"
+                },
+                {
+                    "size_id": "us_8-5",
+                    "display_size": "8.5"
+                },
+                {
+                    "size_id": "us_9",
+                    "display_size": "9"
+                },
+                {
+                    "size_id": "us_9-5",
+                    "display_size": "9.5"
+                },
+                {
+                    "size_id": "us_10",
+                    "display_size": "10"
+                },
+                {
+                    "size_id": "us_10-5",
+                    "display_size": "10.5"
+                },
+                {
+                    "size_id": "us_11",
+                    "display_size": "11"
+                },
+                {
+                    "size_id": "us_11-5",
+                    "display_size": "11.5"
+                },
+                {
+                    "size_id": "us_12",
+                    "display_size": "12"
+                }
+            ]
+        },
+        {
+            "name": "IT",
+            "exact_sizes": [
+                {
+                    "size_id": "it_34",
+                    "display_size": "34"
+                },
+                {
+                    "size_id": "it_34-5",
+                    "display_size": "34.5"
+                },
+                {
+                    "size_id": "it_35",
+                    "display_size": "35"
+                },
+                {
+                    "size_id": "it_35-5",
+                    "display_size": "35.5"
+                },
+                {
+                    "size_id": "it_36",
+                    "display_size": "36"
+                },
+                {
+                    "size_id": "it_36-5",
+                    "display_size": "36.5"
+                },
+                {
+                    "size_id": "it_37",
+                    "display_size": "37"
+                },
+                {
+                    "size_id": "it_37-5",
+                    "display_size": "37.5"
+                },
+                {
+                    "size_id": "it_38",
+                    "display_size": "38"
+                },
+                {
+                    "size_id": "it_38-5",
+                    "display_size": "38.5"
+                },
+                {
+                    "size_id": "it_39",
+                    "display_size": "39"
+                },
+                {
+                    "size_id": "it_39-5",
+                    "display_size": "39.5"
+                },
+                {
+                    "size_id": "it_40",
+                    "display_size": "40"
+                },
+                {
+                    "size_id": "it_40-5",
+                    "display_size": "40.5"
+                },
+                {
+                    "size_id": "it_41",
+                    "display_size": "41"
+                },
+                {
+                    "size_id": "it_41-5",
+                    "display_size": "41.5"
+                },
+                {
+                    "size_id": "it_42",
+                    "display_size": "42"
+                }
+            ]
+        },
+        {
+            "name": "UK",
+            "exact_sizes": [
+                {
+                    "size_id": "uk_1-5",
+                    "display_size": "1.5"
+                },
+                {
+                    "size_id": "uk_2",
+                    "display_size": "2"
+                },
+                {
+                    "size_id": "uk_2-5",
+                    "display_size": "2.5"
+                },
+                {
+                    "size_id": "uk_3",
+                    "display_size": "3"
+                },
+                {
+                    "size_id": "uk_3-5",
+                    "display_size": "3.5"
+                },
+                {
+                    "size_id": "uk_4",
+                    "display_size": "4"
+                },
+                {
+                    "size_id": "uk_4-5",
+                    "display_size": "4.5"
+                },
+                {
+                    "size_id": "uk_5",
+                    "display_size": "5"
+                },
+                {
+                    "size_id": "uk_5-5",
+                    "display_size": "5.5"
+                },
+                {
+                    "size_id": "uk_6",
+                    "display_size": "6"
+                },
+                {
+                    "size_id": "uk_6-5",
+                    "display_size": "6.5"
+                },
+                {
+                    "size_id": "uk_7",
+                    "display_size": "7"
+                },
+                {
+                    "size_id": "uk_7-5",
+                    "display_size": "7.5"
+                },
+                {
+                    "size_id": "uk_8",
+                    "display_size": "8"
+                },
+                {
+                    "size_id": "uk_8-5",
+                    "display_size": "8.5"
+                },
+                {
+                    "size_id": "uk_9",
+                    "display_size": "9"
+                },
+                {
+                    "size_id": "uk_9-5",
+                    "display_size": "9.5"
+                }
+            ]
+        },
+        {
+            "name": "FR",
+            "exact_sizes": [
+                {
+                    "size_id": "fr_35",
+                    "display_size": "35"
+                },
+                {
+                    "size_id": "fr_35-5",
+                    "display_size": "35.5"
+                },
+                {
+                    "size_id": "fr_36",
+                    "display_size": "36"
+                },
+                {
+                    "size_id": "fr_36-5",
+                    "display_size": "36.5"
+                },
+                {
+                    "size_id": "fr_37",
+                    "display_size": "37"
+                },
+                {
+                    "size_id": "fr_37-5",
+                    "display_size": "37.5"
+                },
+                {
+                    "size_id": "fr_38",
+                    "display_size": "38"
+                },
+                {
+                    "size_id": "fr_38-5",
+                    "display_size": "38.5"
+                },
+                {
+                    "size_id": "fr_39",
+                    "display_size": "39"
+                },
+                {
+                    "size_id": "fr_39-5",
+                    "display_size": "39.5"
+                },
+                {
+                    "size_id": "fr_40",
+                    "display_size": "40"
+                },
+                {
+                    "size_id": "fr_40-5",
+                    "display_size": "40.5"
+                },
+                {
+                    "size_id": "fr_41",
+                    "display_size": "41"
+                },
+                {
+                    "size_id": "fr_41-5",
+                    "display_size": "41.5"
+                },
+                {
+                    "size_id": "fr_42",
+                    "display_size": "42"
+                },
+                {
+                    "size_id": "fr_42-5",
+                    "display_size": "42.5"
+                },
+                {
+                    "size_id": "fr_43",
+                    "display_size": "43"
+                }
+            ]
+        }
+    ],
+    "accessories": [
+        {
+            "name": "S/M/L",
+            "exact_sizes": [
+                {
+                    "size_id": "universal_os",
+                    "display_size": "ONE SIZE"
+                }
+            ]
+        }
+    ],
+    "bags": [
+        {
+            "name": "S/M/L",
+            "exact_sizes": [
+                {
+                    "size_id": "universal_os",
+                    "display_size": "ONE SIZE"
+                }
+            ]
+        }
+    ],
+    "jewelry": [
+        {
+            "name": "S/M/L",
+            "exact_sizes": [
+                {
+                    "size_id": "universal_os",
+                    "display_size": "ONE SIZE"
+                }
+            ]
+        }
+    ]
+}

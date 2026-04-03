@@ -1,0 +1,180 @@
+{
+  "ProductColor:1": {
+    "__typename": "ProductColor",
+    "id": "1",
+    "title": "White",
+    "colors": [
+      "ffffff"
+    ],
+    "isLight": true
+  },
+  "ProductColor:2": {
+    "__typename": "ProductColor",
+    "id": "2",
+    "title": "Black",
+    "colors": [
+      "082229"
+    ],
+    "isLight": false
+  },
+  "ProductColor:3": {
+    "__typename": "ProductColor",
+    "id": "3",
+    "title": "Blue",
+    "colors": [
+      "0080ff"
+    ],
+    "isLight": false
+  },
+  "ProductColor:6": {
+    "__typename": "ProductColor",
+    "id": "6",
+    "title": "Brown",
+    "colors": [
+      "8b572a"
+    ],
+    "isLight": false
+  },
+  "ProductColor:7": {
+    "__typename": "ProductColor",
+    "id": "7",
+    "title": "Yellow",
+    "colors": [
+      "f8e71c"
+    ],
+    "isLight": false
+  },
+  "ProductColor:8": {
+    "__typename": "ProductColor",
+    "id": "8",
+    "title": "Green",
+    "colors": [
+      "7ed321"
+    ],
+    "isLight": false
+  },
+  "ProductColor:9": {
+    "__typename": "ProductColor",
+    "id": "9",
+    "title": "Orange",
+    "colors": [
+      "f5a623"
+    ],
+    "isLight": false
+  },
+  "ProductColor:10": {
+    "__typename": "ProductColor",
+    "id": "10",
+    "title": "Purple",
+    "colors": [
+      "9013fe"
+    ],
+    "isLight": false
+  },
+  "ProductColor:11": {
+    "__typename": "ProductColor",
+    "id": "11",
+    "title": "Lilac",
+    "colors": [
+      "c0adef"
+    ],
+    "isLight": false
+  },
+  "ProductColor:12": {
+    "__typename": "ProductColor",
+    "id": "12",
+    "title": "Pink",
+    "colors": [
+      "ff4d79"
+    ],
+    "isLight": false
+  },
+  "ProductColor:13": {
+    "__typename": "ProductColor",
+    "id": "13",
+    "title": "Red",
+    "colors": [
+      "ff3b30"
+    ],
+    "isLight": false
+  },
+  "ProductColor:14": {
+    "__typename": "ProductColor",
+    "id": "14",
+    "title": "Grey",
+    "colors": [
+      "d8d8d8"
+    ],
+    "isLight": false
+  },
+  "ProductColor:15": {
+    "__typename": "ProductColor",
+    "id": "15",
+    "title": "Beige",
+    "colors": [
+      "f5f5dc"
+    ],
+    "isLight": true
+  },
+  "ProductColor:16": {
+    "__typename": "ProductColor",
+    "id": "16",
+    "title": "Cognac",
+    "colors": [
+      "a75430"
+    ],
+    "isLight": false
+  },
+  "ProductColor:17": {
+    "__typename": "ProductColor",
+    "id": "17",
+    "title": "Silver",
+    "colors": [
+      "757575",
+      "ffffff",
+      "757575"
+    ],
+    "isLight": true
+  },
+  "ProductColor:18": {
+    "__typename": "ProductColor",
+    "id": "18",
+    "title": "Gold",
+    "colors": [
+      "ffb700",
+      "ffffff",
+      "ffb700"
+    ],
+    "isLight": true
+  },
+  "ProductColor:19": {
+    "__typename": "ProductColor",
+    "id": "19",
+    "title": "Denim",
+    "colors": [
+      "1560bd"
+    ],
+    "isLight": false
+  },
+  "ProductColor:22": {
+    "__typename": "ProductColor",
+    "id": "22",
+    "title": "Neon",
+    "colors": [
+      "ff5100",
+      "ff00aa",
+      "64ff00",
+      "f2ff00"
+    ],
+    "isLight": false
+  },
+  "ProductColor:24": {
+    "__typename": "ProductColor",
+    "id": "24",
+    "title": "Turquiose",
+    "colors": [
+      "00dfff"
+    ],
+    "isLight": false
+  }
+}

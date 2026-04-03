@@ -1,0 +1,1752 @@
+{
+  "ProductSizeType:9": {
+    "__typename": "ProductSizeType",
+    "id": "9",
+    "title": "Letter size",
+    "options": [
+      {
+        "__ref": "ProductSizeOption:280"
+      },
+      {
+        "__ref": "ProductSizeOption:281"
+      },
+      {
+        "__ref": "ProductSizeOption:282"
+      },
+      {
+        "__ref": "ProductSizeOption:283"
+      },
+      {
+        "__ref": "ProductSizeOption:284"
+      },
+      {
+        "__ref": "ProductSizeOption:285"
+      },
+      {
+        "__ref": "ProductSizeOption:286"
+      },
+      {
+        "__ref": "ProductSizeOption:287"
+      },
+      {
+        "__ref": "ProductSizeOption:288"
+      },
+      {
+        "__ref": "ProductSizeOption:534"
+      },
+      {
+        "__ref": "ProductSizeOption:535"
+      },
+      {
+        "__ref": "ProductSizeOption:540"
+      }
+    ]
+  },
+  "ProductSizeType:16": {
+    "__typename": "ProductSizeType",
+    "id": "16",
+    "title": "Shoe size",
+    "options": [
+      {
+        "__ref": "ProductSizeOption:405"
+      },
+      {
+        "__ref": "ProductSizeOption:406"
+      },
+      {
+        "__ref": "ProductSizeOption:407"
+      },
+      {
+        "__ref": "ProductSizeOption:408"
+      },
+      {
+        "__ref": "ProductSizeOption:409"
+      },
+      {
+        "__ref": "ProductSizeOption:410"
+      },
+      {
+        "__ref": "ProductSizeOption:411"
+      },
+      {
+        "__ref": "ProductSizeOption:412"
+      },
+      {
+        "__ref": "ProductSizeOption:413"
+      },
+      {
+        "__ref": "ProductSizeOption:414"
+      },
+      {
+        "__ref": "ProductSizeOption:415"
+      },
+      {
+        "__ref": "ProductSizeOption:416"
+      },
+      {
+        "__ref": "ProductSizeOption:417"
+      },
+      {
+        "__ref": "ProductSizeOption:418"
+      },
+      {
+        "__ref": "ProductSizeOption:419"
+      },
+      {
+        "__ref": "ProductSizeOption:420"
+      },
+      {
+        "__ref": "ProductSizeOption:421"
+      },
+      {
+        "__ref": "ProductSizeOption:422"
+      },
+      {
+        "__ref": "ProductSizeOption:423"
+      },
+      {
+        "__ref": "ProductSizeOption:424"
+      },
+      {
+        "__ref": "ProductSizeOption:425"
+      },
+      {
+        "__ref": "ProductSizeOption:426"
+      },
+      {
+        "__ref": "ProductSizeOption:427"
+      }
+    ]
+  },
+  "ProductSizeType:4": {
+    "__typename": "ProductSizeType",
+    "id": "4",
+    "title": "Number size",
+    "options": [
+      {
+        "__ref": "ProductSizeOption:175"
+      },
+      {
+        "__ref": "ProductSizeOption:176"
+      },
+      {
+        "__ref": "ProductSizeOption:177"
+      },
+      {
+        "__ref": "ProductSizeOption:178"
+      },
+      {
+        "__ref": "ProductSizeOption:527"
+      },
+      {
+        "__ref": "ProductSizeOption:179"
+      },
+      {
+        "__ref": "ProductSizeOption:180"
+      },
+      {
+        "__ref": "ProductSizeOption:181"
+      },
+      {
+        "__ref": "ProductSizeOption:182"
+      },
+      {
+        "__ref": "ProductSizeOption:183"
+      },
+      {
+        "__ref": "ProductSizeOption:184"
+      },
+      {
+        "__ref": "ProductSizeOption:528"
+      },
+      {
+        "__ref": "ProductSizeOption:529"
+      },
+      {
+        "__ref": "ProductSizeOption:530"
+      },
+      {
+        "__ref": "ProductSizeOption:536"
+      },
+      {
+        "__ref": "ProductSizeOption:537"
+      },
+      {
+        "__ref": "ProductSizeOption:538"
+      },
+      {
+        "__ref": "ProductSizeOption:539"
+      }
+    ]
+  },
+  "ProductSizeType:14": {
+    "__typename": "ProductSizeType",
+    "id": "14",
+    "title": "US Shirt neck sizes",
+    "options": [
+      {
+        "__ref": "ProductSizeOption:360"
+      },
+      {
+        "__ref": "ProductSizeOption:361"
+      },
+      {
+        "__ref": "ProductSizeOption:362"
+      },
+      {
+        "__ref": "ProductSizeOption:363"
+      },
+      {
+        "__ref": "ProductSizeOption:364"
+      },
+      {
+        "__ref": "ProductSizeOption:365"
+      },
+      {
+        "__ref": "ProductSizeOption:366"
+      },
+      {
+        "__ref": "ProductSizeOption:367"
+      },
+      {
+        "__ref": "ProductSizeOption:368"
+      },
+      {
+        "__ref": "ProductSizeOption:369"
+      },
+      {
+        "__ref": "ProductSizeOption:370"
+      },
+      {
+        "__ref": "ProductSizeOption:371"
+      }
+    ]
+  },
+  "ProductSizeType:17": {
+    "__typename": "ProductSizeType",
+    "id": "17",
+    "title": "Suits & Blazers size",
+    "options": [
+      {
+        "__ref": "ProductSizeOption:428"
+      },
+      {
+        "__ref": "ProductSizeOption:429"
+      },
+      {
+        "__ref": "ProductSizeOption:430"
+      },
+      {
+        "__ref": "ProductSizeOption:431"
+      },
+      {
+        "__ref": "ProductSizeOption:432"
+      },
+      {
+        "__ref": "ProductSizeOption:433"
+      },
+      {
+        "__ref": "ProductSizeOption:434"
+      },
+      {
+        "__ref": "ProductSizeOption:435"
+      },
+      {
+        "__ref": "ProductSizeOption:436"
+      },
+      {
+        "__ref": "ProductSizeOption:437"
+      },
+      {
+        "__ref": "ProductSizeOption:438"
+      },
+      {
+        "__ref": "ProductSizeOption:439"
+      },
+      {
+        "__ref": "ProductSizeOption:440"
+      },
+      {
+        "__ref": "ProductSizeOption:441"
+      },
+      {
+        "__ref": "ProductSizeOption:442"
+      },
+      {
+        "__ref": "ProductSizeOption:443"
+      },
+      {
+        "__ref": "ProductSizeOption:444"
+      },
+      {
+        "__ref": "ProductSizeOption:445"
+      },
+      {
+        "__ref": "ProductSizeOption:446"
+      },
+      {
+        "__ref": "ProductSizeOption:447"
+      },
+      {
+        "__ref": "ProductSizeOption:448"
+      },
+      {
+        "__ref": "ProductSizeOption:449"
+      },
+      {
+        "__ref": "ProductSizeOption:450"
+      },
+      {
+        "__ref": "ProductSizeOption:451"
+      },
+      {
+        "__ref": "ProductSizeOption:452"
+      },
+      {
+        "__ref": "ProductSizeOption:453"
+      },
+      {
+        "__ref": "ProductSizeOption:454"
+      },
+      {
+        "__ref": "ProductSizeOption:455"
+      },
+      {
+        "__ref": "ProductSizeOption:456"
+      },
+      {
+        "__ref": "ProductSizeOption:457"
+      },
+      {
+        "__ref": "ProductSizeOption:458"
+      },
+      {
+        "__ref": "ProductSizeOption:459"
+      },
+      {
+        "__ref": "ProductSizeOption:460"
+      },
+      {
+        "__ref": "ProductSizeOption:461"
+      },
+      {
+        "__ref": "ProductSizeOption:462"
+      },
+      {
+        "__ref": "ProductSizeOption:463"
+      },
+      {
+        "__ref": "ProductSizeOption:464"
+      },
+      {
+        "__ref": "ProductSizeOption:465"
+      },
+      {
+        "__ref": "ProductSizeOption:466"
+      },
+      {
+        "__ref": "ProductSizeOption:467"
+      },
+      {
+        "__ref": "ProductSizeOption:468"
+      },
+      {
+        "__ref": "ProductSizeOption:469"
+      },
+      {
+        "__ref": "ProductSizeOption:470"
+      },
+      {
+        "__ref": "ProductSizeOption:471"
+      },
+      {
+        "__ref": "ProductSizeOption:472"
+      },
+      {
+        "__ref": "ProductSizeOption:473"
+      },
+      {
+        "__ref": "ProductSizeOption:474"
+      },
+      {
+        "__ref": "ProductSizeOption:475"
+      },
+      {
+        "__ref": "ProductSizeOption:476"
+      },
+      {
+        "__ref": "ProductSizeOption:477"
+      },
+      {
+        "__ref": "ProductSizeOption:478"
+      },
+      {
+        "__ref": "ProductSizeOption:479"
+      },
+      {
+        "__ref": "ProductSizeOption:480"
+      },
+      {
+        "__ref": "ProductSizeOption:481"
+      },
+      {
+        "__ref": "ProductSizeOption:482"
+      },
+      {
+        "__ref": "ProductSizeOption:483"
+      },
+      {
+        "__ref": "ProductSizeOption:484"
+      },
+      {
+        "__ref": "ProductSizeOption:485"
+      },
+      {
+        "__ref": "ProductSizeOption:486"
+      },
+      {
+        "__ref": "ProductSizeOption:487"
+      },
+      {
+        "__ref": "ProductSizeOption:488"
+      },
+      {
+        "__ref": "ProductSizeOption:489"
+      },
+      {
+        "__ref": "ProductSizeOption:490"
+      },
+      {
+        "__ref": "ProductSizeOption:491"
+      },
+      {
+        "__ref": "ProductSizeOption:492"
+      },
+      {
+        "__ref": "ProductSizeOption:493"
+      },
+      {
+        "__ref": "ProductSizeOption:494"
+      },
+      {
+        "__ref": "ProductSizeOption:495"
+      },
+      {
+        "__ref": "ProductSizeOption:496"
+      }
+    ]
+  },
+  "ProductSizeType:19": {
+    "__typename": "ProductSizeType",
+    "id": "19",
+    "title": "Waist sizes",
+    "options": [
+      {
+        "__ref": "ProductSizeOption:526"
+      },
+      {
+        "__ref": "ProductSizeOption:509"
+      },
+      {
+        "__ref": "ProductSizeOption:510"
+      },
+      {
+        "__ref": "ProductSizeOption:511"
+      },
+      {
+        "__ref": "ProductSizeOption:512"
+      },
+      {
+        "__ref": "ProductSizeOption:513"
+      },
+      {
+        "__ref": "ProductSizeOption:514"
+      },
+      {
+        "__ref": "ProductSizeOption:515"
+      },
+      {
+        "__ref": "ProductSizeOption:516"
+      },
+      {
+        "__ref": "ProductSizeOption:517"
+      },
+      {
+        "__ref": "ProductSizeOption:518"
+      },
+      {
+        "__ref": "ProductSizeOption:519"
+      },
+      {
+        "__ref": "ProductSizeOption:520"
+      },
+      {
+        "__ref": "ProductSizeOption:521"
+      },
+      {
+        "__ref": "ProductSizeOption:522"
+      },
+      {
+        "__ref": "ProductSizeOption:523"
+      },
+      {
+        "__ref": "ProductSizeOption:524"
+      },
+      {
+        "__ref": "ProductSizeOption:525"
+      }
+    ]
+  },
+  "ProductSizeType:3": {
+    "__typename": "ProductSizeType",
+    "id": "3",
+    "title": "EU Bra size",
+    "options": [
+      {
+        "__ref": "ProductSizeOption:85"
+      },
+      {
+        "__ref": "ProductSizeOption:86"
+      },
+      {
+        "__ref": "ProductSizeOption:87"
+      },
+      {
+        "__ref": "ProductSizeOption:88"
+      },
+      {
+        "__ref": "ProductSizeOption:89"
+      },
+      {
+        "__ref": "ProductSizeOption:90"
+      },
+      {
+        "__ref": "ProductSizeOption:91"
+      },
+      {
+        "__ref": "ProductSizeOption:92"
+      },
+      {
+        "__ref": "ProductSizeOption:93"
+      },
+      {
+        "__ref": "ProductSizeOption:94"
+      },
+      {
+        "__ref": "ProductSizeOption:95"
+      },
+      {
+        "__ref": "ProductSizeOption:96"
+      },
+      {
+        "__ref": "ProductSizeOption:97"
+      },
+      {
+        "__ref": "ProductSizeOption:98"
+      },
+      {
+        "__ref": "ProductSizeOption:99"
+      },
+      {
+        "__ref": "ProductSizeOption:100"
+      },
+      {
+        "__ref": "ProductSizeOption:101"
+      },
+      {
+        "__ref": "ProductSizeOption:102"
+      },
+      {
+        "__ref": "ProductSizeOption:103"
+      },
+      {
+        "__ref": "ProductSizeOption:104"
+      },
+      {
+        "__ref": "ProductSizeOption:105"
+      },
+      {
+        "__ref": "ProductSizeOption:106"
+      },
+      {
+        "__ref": "ProductSizeOption:107"
+      },
+      {
+        "__ref": "ProductSizeOption:108"
+      },
+      {
+        "__ref": "ProductSizeOption:109"
+      },
+      {
+        "__ref": "ProductSizeOption:110"
+      },
+      {
+        "__ref": "ProductSizeOption:111"
+      },
+      {
+        "__ref": "ProductSizeOption:112"
+      },
+      {
+        "__ref": "ProductSizeOption:113"
+      },
+      {
+        "__ref": "ProductSizeOption:114"
+      },
+      {
+        "__ref": "ProductSizeOption:115"
+      },
+      {
+        "__ref": "ProductSizeOption:116"
+      },
+      {
+        "__ref": "ProductSizeOption:117"
+      },
+      {
+        "__ref": "ProductSizeOption:118"
+      },
+      {
+        "__ref": "ProductSizeOption:119"
+      },
+      {
+        "__ref": "ProductSizeOption:120"
+      },
+      {
+        "__ref": "ProductSizeOption:121"
+      },
+      {
+        "__ref": "ProductSizeOption:122"
+      },
+      {
+        "__ref": "ProductSizeOption:123"
+      },
+      {
+        "__ref": "ProductSizeOption:124"
+      },
+      {
+        "__ref": "ProductSizeOption:125"
+      },
+      {
+        "__ref": "ProductSizeOption:126"
+      },
+      {
+        "__ref": "ProductSizeOption:127"
+      },
+      {
+        "__ref": "ProductSizeOption:128"
+      },
+      {
+        "__ref": "ProductSizeOption:129"
+      },
+      {
+        "__ref": "ProductSizeOption:130"
+      },
+      {
+        "__ref": "ProductSizeOption:131"
+      },
+      {
+        "__ref": "ProductSizeOption:132"
+      },
+      {
+        "__ref": "ProductSizeOption:133"
+      },
+      {
+        "__ref": "ProductSizeOption:134"
+      },
+      {
+        "__ref": "ProductSizeOption:135"
+      },
+      {
+        "__ref": "ProductSizeOption:136"
+      },
+      {
+        "__ref": "ProductSizeOption:137"
+      },
+      {
+        "__ref": "ProductSizeOption:138"
+      },
+      {
+        "__ref": "ProductSizeOption:531"
+      },
+      {
+        "__ref": "ProductSizeOption:532"
+      },
+      {
+        "__ref": "ProductSizeOption:139"
+      },
+      {
+        "__ref": "ProductSizeOption:140"
+      },
+      {
+        "__ref": "ProductSizeOption:141"
+      },
+      {
+        "__ref": "ProductSizeOption:142"
+      },
+      {
+        "__ref": "ProductSizeOption:143"
+      },
+      {
+        "__ref": "ProductSizeOption:144"
+      },
+      {
+        "__ref": "ProductSizeOption:145"
+      },
+      {
+        "__ref": "ProductSizeOption:146"
+      },
+      {
+        "__ref": "ProductSizeOption:147"
+      },
+      {
+        "__ref": "ProductSizeOption:148"
+      },
+      {
+        "__ref": "ProductSizeOption:149"
+      },
+      {
+        "__ref": "ProductSizeOption:150"
+      },
+      {
+        "__ref": "ProductSizeOption:151"
+      },
+      {
+        "__ref": "ProductSizeOption:152"
+      },
+      {
+        "__ref": "ProductSizeOption:153"
+      },
+      {
+        "__ref": "ProductSizeOption:154"
+      },
+      {
+        "__ref": "ProductSizeOption:155"
+      },
+      {
+        "__ref": "ProductSizeOption:156"
+      },
+      {
+        "__ref": "ProductSizeOption:157"
+      },
+      {
+        "__ref": "ProductSizeOption:158"
+      },
+      {
+        "__ref": "ProductSizeOption:159"
+      },
+      {
+        "__ref": "ProductSizeOption:160"
+      },
+      {
+        "__ref": "ProductSizeOption:161"
+      },
+      {
+        "__ref": "ProductSizeOption:162"
+      },
+      {
+        "__ref": "ProductSizeOption:163"
+      },
+      {
+        "__ref": "ProductSizeOption:164"
+      },
+      {
+        "__ref": "ProductSizeOption:165"
+      },
+      {
+        "__ref": "ProductSizeOption:166"
+      },
+      {
+        "__ref": "ProductSizeOption:167"
+      },
+      {
+        "__ref": "ProductSizeOption:168"
+      },
+      {
+        "__ref": "ProductSizeOption:169"
+      },
+      {
+        "__ref": "ProductSizeOption:170"
+      },
+      {
+        "__ref": "ProductSizeOption:171"
+      },
+      {
+        "__ref": "ProductSizeOption:172"
+      },
+      {
+        "__ref": "ProductSizeOption:173"
+      },
+      {
+        "__ref": "ProductSizeOption:174"
+      }
+    ]
+  },
+  "ProductSizeType:12": {
+    "__typename": "ProductSizeType",
+    "id": "12",
+    "title": "Ring size US",
+    "options": [
+      {
+        "__ref": "ProductSizeOption:336"
+      },
+      {
+        "__ref": "ProductSizeOption:337"
+      },
+      {
+        "__ref": "ProductSizeOption:338"
+      },
+      {
+        "__ref": "ProductSizeOption:339"
+      },
+      {
+        "__ref": "ProductSizeOption:340"
+      },
+      {
+        "__ref": "ProductSizeOption:341"
+      },
+      {
+        "__ref": "ProductSizeOption:342"
+      },
+      {
+        "__ref": "ProductSizeOption:343"
+      },
+      {
+        "__ref": "ProductSizeOption:344"
+      },
+      {
+        "__ref": "ProductSizeOption:345"
+      },
+      {
+        "__ref": "ProductSizeOption:346"
+      },
+      {
+        "__ref": "ProductSizeOption:533"
+      },
+      {
+        "__ref": "ProductSizeOption:347"
+      },
+      {
+        "__ref": "ProductSizeOption:348"
+      },
+      {
+        "__ref": "ProductSizeOption:349"
+      },
+      {
+        "__ref": "ProductSizeOption:350"
+      },
+      {
+        "__ref": "ProductSizeOption:351"
+      },
+      {
+        "__ref": "ProductSizeOption:352"
+      }
+    ]
+  },
+  "ProductSizeType:8": {
+    "__typename": "ProductSizeType",
+    "id": "8",
+    "title": "US Kids sizes",
+    "options": [
+      {
+        "__ref": "ProductSizeOption:263"
+      },
+      {
+        "__ref": "ProductSizeOption:264"
+      },
+      {
+        "__ref": "ProductSizeOption:265"
+      },
+      {
+        "__ref": "ProductSizeOption:266"
+      },
+      {
+        "__ref": "ProductSizeOption:267"
+      },
+      {
+        "__ref": "ProductSizeOption:268"
+      },
+      {
+        "__ref": "ProductSizeOption:269"
+      },
+      {
+        "__ref": "ProductSizeOption:270"
+      },
+      {
+        "__ref": "ProductSizeOption:271"
+      },
+      {
+        "__ref": "ProductSizeOption:272"
+      },
+      {
+        "__ref": "ProductSizeOption:273"
+      },
+      {
+        "__ref": "ProductSizeOption:274"
+      },
+      {
+        "__ref": "ProductSizeOption:275"
+      },
+      {
+        "__ref": "ProductSizeOption:276"
+      },
+      {
+        "__ref": "ProductSizeOption:277"
+      },
+      {
+        "__ref": "ProductSizeOption:278"
+      },
+      {
+        "__ref": "ProductSizeOption:279"
+      }
+    ]
+  },
+  "ProductSizeType:7": {
+    "__typename": "ProductSizeType",
+    "id": "7",
+    "title": "US Kids shoe sizes",
+    "options": [
+      {
+        "__ref": "ProductSizeOption:240"
+      },
+      {
+        "__ref": "ProductSizeOption:241"
+      },
+      {
+        "__ref": "ProductSizeOption:242"
+      },
+      {
+        "__ref": "ProductSizeOption:243"
+      },
+      {
+        "__ref": "ProductSizeOption:244"
+      },
+      {
+        "__ref": "ProductSizeOption:245"
+      },
+      {
+        "__ref": "ProductSizeOption:246"
+      },
+      {
+        "__ref": "ProductSizeOption:247"
+      },
+      {
+        "__ref": "ProductSizeOption:248"
+      },
+      {
+        "__ref": "ProductSizeOption:249"
+      },
+      {
+        "__ref": "ProductSizeOption:250"
+      },
+      {
+        "__ref": "ProductSizeOption:251"
+      },
+      {
+        "__ref": "ProductSizeOption:252"
+      },
+      {
+        "__ref": "ProductSizeOption:253"
+      },
+      {
+        "__ref": "ProductSizeOption:254"
+      },
+      {
+        "__ref": "ProductSizeOption:255"
+      },
+      {
+        "__ref": "ProductSizeOption:256"
+      },
+      {
+        "__ref": "ProductSizeOption:257"
+      },
+      {
+        "__ref": "ProductSizeOption:258"
+      },
+      {
+        "__ref": "ProductSizeOption:259"
+      },
+      {
+        "__ref": "ProductSizeOption:260"
+      },
+      {
+        "__ref": "ProductSizeOption:261"
+      },
+      {
+        "__ref": "ProductSizeOption:262"
+      }
+    ]
+  },
+  "ProductSizeType:1": {
+    "__typename": "ProductSizeType",
+    "id": "1",
+    "title": "Baby size",
+    "options": [
+      {
+        "__ref": "ProductSizeOption:2"
+      },
+      {
+        "__ref": "ProductSizeOption:3"
+      },
+      {
+        "__ref": "ProductSizeOption:4"
+      },
+      {
+        "__ref": "ProductSizeOption:5"
+      },
+      {
+        "__ref": "ProductSizeOption:6"
+      },
+      {
+        "__ref": "ProductSizeOption:7"
+      },
+      {
+        "__ref": "ProductSizeOption:8"
+      },
+      {
+        "__ref": "ProductSizeOption:9"
+      },
+      {
+        "__ref": "ProductSizeOption:10"
+      },
+      {
+        "__ref": "ProductSizeOption:11"
+      },
+      {
+        "__ref": "ProductSizeOption:12"
+      },
+      {
+        "__ref": "ProductSizeOption:13"
+      },
+      {
+        "__ref": "ProductSizeOption:14"
+      },
+      {
+        "__ref": "ProductSizeOption:1"
+      }
+    ]
+  },
+  "ProductSizeType:10": {
+    "__typename": "ProductSizeType",
+    "id": "10",
+    "title": "Maternity size",
+    "options": [
+      {
+        "__ref": "ProductSizeOption:289"
+      },
+      {
+        "__ref": "ProductSizeOption:290"
+      },
+      {
+        "__ref": "ProductSizeOption:291"
+      },
+      {
+        "__ref": "ProductSizeOption:292"
+      },
+      {
+        "__ref": "ProductSizeOption:293"
+      },
+      {
+        "__ref": "ProductSizeOption:294"
+      },
+      {
+        "__ref": "ProductSizeOption:295"
+      },
+      {
+        "__ref": "ProductSizeOption:296"
+      },
+      {
+        "__ref": "ProductSizeOption:297"
+      }
+    ]
+  },
+  "ProductSizeType:11": {
+    "__typename": "ProductSizeType",
+    "id": "11",
+    "title": "Ring size",
+    "options": [
+      {
+        "__ref": "ProductSizeOption:298"
+      },
+      {
+        "__ref": "ProductSizeOption:299"
+      },
+      {
+        "__ref": "ProductSizeOption:300"
+      },
+      {
+        "__ref": "ProductSizeOption:301"
+      },
+      {
+        "__ref": "ProductSizeOption:302"
+      },
+      {
+        "__ref": "ProductSizeOption:303"
+      },
+      {
+        "__ref": "ProductSizeOption:304"
+      },
+      {
+        "__ref": "ProductSizeOption:305"
+      },
+      {
+        "__ref": "ProductSizeOption:306"
+      },
+      {
+        "__ref": "ProductSizeOption:307"
+      },
+      {
+        "__ref": "ProductSizeOption:308"
+      },
+      {
+        "__ref": "ProductSizeOption:309"
+      },
+      {
+        "__ref": "ProductSizeOption:310"
+      },
+      {
+        "__ref": "ProductSizeOption:311"
+      },
+      {
+        "__ref": "ProductSizeOption:312"
+      },
+      {
+        "__ref": "ProductSizeOption:313"
+      },
+      {
+        "__ref": "ProductSizeOption:314"
+      },
+      {
+        "__ref": "ProductSizeOption:315"
+      },
+      {
+        "__ref": "ProductSizeOption:316"
+      },
+      {
+        "__ref": "ProductSizeOption:317"
+      },
+      {
+        "__ref": "ProductSizeOption:318"
+      },
+      {
+        "__ref": "ProductSizeOption:319"
+      },
+      {
+        "__ref": "ProductSizeOption:320"
+      },
+      {
+        "__ref": "ProductSizeOption:321"
+      },
+      {
+        "__ref": "ProductSizeOption:322"
+      },
+      {
+        "__ref": "ProductSizeOption:323"
+      },
+      {
+        "__ref": "ProductSizeOption:324"
+      },
+      {
+        "__ref": "ProductSizeOption:325"
+      },
+      {
+        "__ref": "ProductSizeOption:326"
+      },
+      {
+        "__ref": "ProductSizeOption:327"
+      },
+      {
+        "__ref": "ProductSizeOption:328"
+      },
+      {
+        "__ref": "ProductSizeOption:329"
+      },
+      {
+        "__ref": "ProductSizeOption:330"
+      },
+      {
+        "__ref": "ProductSizeOption:331"
+      },
+      {
+        "__ref": "ProductSizeOption:332"
+      },
+      {
+        "__ref": "ProductSizeOption:333"
+      },
+      {
+        "__ref": "ProductSizeOption:334"
+      },
+      {
+        "__ref": "ProductSizeOption:335"
+      }
+    ]
+  },
+  "ProductSizeType:13": {
+    "__typename": "ProductSizeType",
+    "id": "13",
+    "title": "EU Shirt sizes",
+    "options": [
+      {
+        "__ref": "ProductSizeOption:353"
+      },
+      {
+        "__ref": "ProductSizeOption:354"
+      },
+      {
+        "__ref": "ProductSizeOption:355"
+      },
+      {
+        "__ref": "ProductSizeOption:356"
+      },
+      {
+        "__ref": "ProductSizeOption:357"
+      },
+      {
+        "__ref": "ProductSizeOption:358"
+      },
+      {
+        "__ref": "ProductSizeOption:359"
+      }
+    ]
+  },
+  "ProductSizeType:15": {
+    "__typename": "ProductSizeType",
+    "id": "15",
+    "title": "EU Shoe size",
+    "options": [
+      {
+        "__ref": "ProductSizeOption:372"
+      },
+      {
+        "__ref": "ProductSizeOption:373"
+      },
+      {
+        "__ref": "ProductSizeOption:374"
+      },
+      {
+        "__ref": "ProductSizeOption:375"
+      },
+      {
+        "__ref": "ProductSizeOption:376"
+      },
+      {
+        "__ref": "ProductSizeOption:377"
+      },
+      {
+        "__ref": "ProductSizeOption:378"
+      },
+      {
+        "__ref": "ProductSizeOption:379"
+      },
+      {
+        "__ref": "ProductSizeOption:380"
+      },
+      {
+        "__ref": "ProductSizeOption:381"
+      },
+      {
+        "__ref": "ProductSizeOption:382"
+      },
+      {
+        "__ref": "ProductSizeOption:383"
+      },
+      {
+        "__ref": "ProductSizeOption:384"
+      },
+      {
+        "__ref": "ProductSizeOption:385"
+      },
+      {
+        "__ref": "ProductSizeOption:386"
+      },
+      {
+        "__ref": "ProductSizeOption:387"
+      },
+      {
+        "__ref": "ProductSizeOption:388"
+      },
+      {
+        "__ref": "ProductSizeOption:389"
+      },
+      {
+        "__ref": "ProductSizeOption:390"
+      },
+      {
+        "__ref": "ProductSizeOption:391"
+      },
+      {
+        "__ref": "ProductSizeOption:392"
+      },
+      {
+        "__ref": "ProductSizeOption:393"
+      },
+      {
+        "__ref": "ProductSizeOption:394"
+      },
+      {
+        "__ref": "ProductSizeOption:395"
+      },
+      {
+        "__ref": "ProductSizeOption:396"
+      },
+      {
+        "__ref": "ProductSizeOption:397"
+      },
+      {
+        "__ref": "ProductSizeOption:398"
+      },
+      {
+        "__ref": "ProductSizeOption:399"
+      },
+      {
+        "__ref": "ProductSizeOption:400"
+      },
+      {
+        "__ref": "ProductSizeOption:401"
+      },
+      {
+        "__ref": "ProductSizeOption:402"
+      },
+      {
+        "__ref": "ProductSizeOption:403"
+      },
+      {
+        "__ref": "ProductSizeOption:404"
+      }
+    ]
+  },
+  "ProductSizeType:18": {
+    "__typename": "ProductSizeType",
+    "id": "18",
+    "title": "Pants sizes",
+    "options": [
+      {
+        "__ref": "ProductSizeOption:497"
+      },
+      {
+        "__ref": "ProductSizeOption:498"
+      },
+      {
+        "__ref": "ProductSizeOption:499"
+      },
+      {
+        "__ref": "ProductSizeOption:500"
+      },
+      {
+        "__ref": "ProductSizeOption:501"
+      },
+      {
+        "__ref": "ProductSizeOption:502"
+      },
+      {
+        "__ref": "ProductSizeOption:503"
+      },
+      {
+        "__ref": "ProductSizeOption:504"
+      },
+      {
+        "__ref": "ProductSizeOption:505"
+      },
+      {
+        "__ref": "ProductSizeOption:506"
+      },
+      {
+        "__ref": "ProductSizeOption:507"
+      },
+      {
+        "__ref": "ProductSizeOption:508"
+      }
+    ]
+  },
+  "ProductSizeType:5": {
+    "__typename": "ProductSizeType",
+    "id": "5",
+    "title": "EU Kids sizes",
+    "options": [
+      {
+        "__ref": "ProductSizeOption:185"
+      },
+      {
+        "__ref": "ProductSizeOption:186"
+      },
+      {
+        "__ref": "ProductSizeOption:187"
+      },
+      {
+        "__ref": "ProductSizeOption:188"
+      },
+      {
+        "__ref": "ProductSizeOption:189"
+      },
+      {
+        "__ref": "ProductSizeOption:190"
+      },
+      {
+        "__ref": "ProductSizeOption:191"
+      },
+      {
+        "__ref": "ProductSizeOption:192"
+      },
+      {
+        "__ref": "ProductSizeOption:193"
+      },
+      {
+        "__ref": "ProductSizeOption:194"
+      },
+      {
+        "__ref": "ProductSizeOption:195"
+      },
+      {
+        "__ref": "ProductSizeOption:196"
+      },
+      {
+        "__ref": "ProductSizeOption:197"
+      },
+      {
+        "__ref": "ProductSizeOption:198"
+      },
+      {
+        "__ref": "ProductSizeOption:199"
+      },
+      {
+        "__ref": "ProductSizeOption:200"
+      },
+      {
+        "__ref": "ProductSizeOption:201"
+      },
+      {
+        "__ref": "ProductSizeOption:202"
+      },
+      {
+        "__ref": "ProductSizeOption:203"
+      },
+      {
+        "__ref": "ProductSizeOption:204"
+      },
+      {
+        "__ref": "ProductSizeOption:205"
+      },
+      {
+        "__ref": "ProductSizeOption:206"
+      },
+      {
+        "__ref": "ProductSizeOption:207"
+      },
+      {
+        "__ref": "ProductSizeOption:208"
+      }
+    ]
+  },
+  "ProductSizeType:6": {
+    "__typename": "ProductSizeType",
+    "id": "6",
+    "title": "EU Kids shoe sizes",
+    "options": [
+      {
+        "__ref": "ProductSizeOption:209"
+      },
+      {
+        "__ref": "ProductSizeOption:210"
+      },
+      {
+        "__ref": "ProductSizeOption:211"
+      },
+      {
+        "__ref": "ProductSizeOption:212"
+      },
+      {
+        "__ref": "ProductSizeOption:213"
+      },
+      {
+        "__ref": "ProductSizeOption:214"
+      },
+      {
+        "__ref": "ProductSizeOption:215"
+      },
+      {
+        "__ref": "ProductSizeOption:216"
+      },
+      {
+        "__ref": "ProductSizeOption:217"
+      },
+      {
+        "__ref": "ProductSizeOption:218"
+      },
+      {
+        "__ref": "ProductSizeOption:219"
+      },
+      {
+        "__ref": "ProductSizeOption:220"
+      },
+      {
+        "__ref": "ProductSizeOption:221"
+      },
+      {
+        "__ref": "ProductSizeOption:222"
+      },
+      {
+        "__ref": "ProductSizeOption:223"
+      },
+      {
+        "__ref": "ProductSizeOption:224"
+      },
+      {
+        "__ref": "ProductSizeOption:225"
+      },
+      {
+        "__ref": "ProductSizeOption:226"
+      },
+      {
+        "__ref": "ProductSizeOption:227"
+      },
+      {
+        "__ref": "ProductSizeOption:228"
+      },
+      {
+        "__ref": "ProductSizeOption:229"
+      },
+      {
+        "__ref": "ProductSizeOption:230"
+      },
+      {
+        "__ref": "ProductSizeOption:231"
+      },
+      {
+        "__ref": "ProductSizeOption:232"
+      },
+      {
+        "__ref": "ProductSizeOption:233"
+      },
+      {
+        "__ref": "ProductSizeOption:234"
+      },
+      {
+        "__ref": "ProductSizeOption:235"
+      },
+      {
+        "__ref": "ProductSizeOption:236"
+      },
+      {
+        "__ref": "ProductSizeOption:237"
+      },
+      {
+        "__ref": "ProductSizeOption:238"
+      },
+      {
+        "__ref": "ProductSizeOption:239"
+      }
+    ]
+  },
+  "ProductSizeType:2": {
+    "__typename": "ProductSizeType",
+    "id": "2",
+    "title": "EU Bra size",
+    "options": [{
+        "__ref": "ProductSizeOption:15"
+    },
+    {
+        "__ref": "ProductSizeOption:16"
+    },
+    {
+        "__ref": "ProductSizeOption:17"
+    },
+    {
+        "__ref": "ProductSizeOption:18"
+    },
+    {
+        "__ref": "ProductSizeOption:19"
+    },
+    {
+        "__ref": "ProductSizeOption:20"
+    },
+    {
+        "__ref": "ProductSizeOption:21"
+    },
+    {
+        "__ref": "ProductSizeOption:22"
+    },
+    {
+        "__ref": "ProductSizeOption:23"
+    },
+    {
+        "__ref": "ProductSizeOption:24"
+    },
+    {
+        "__ref": "ProductSizeOption:25"
+    },
+    {
+        "__ref": "ProductSizeOption:26"
+    },
+    {
+        "__ref": "ProductSizeOption:27"
+    },
+    {
+        "__ref": "ProductSizeOption:28"
+    },
+    {
+        "__ref": "ProductSizeOption:29"
+    },
+    {
+        "__ref": "ProductSizeOption:30"
+    },
+    {
+        "__ref": "ProductSizeOption:31"
+    },
+    {
+        "__ref": "ProductSizeOption:32"
+    },
+    {
+        "__ref": "ProductSizeOption:33"
+    },
+    {
+        "__ref": "ProductSizeOption:34"
+    },
+    {
+        "__ref": "ProductSizeOption:35"
+    },
+    {
+        "__ref": "ProductSizeOption:36"
+    },
+    {
+        "__ref": "ProductSizeOption:37"
+    },
+    {
+        "__ref": "ProductSizeOption:38"
+    },
+    {
+        "__ref": "ProductSizeOption:39"
+    },
+    {
+        "__ref": "ProductSizeOption:40"},
+        {
+            "__ref": "ProductSizeOption:41"
+        },
+        {
+            "__ref": "ProductSizeOption:42"
+        },
+        {
+            "__ref": "ProductSizeOption:43"
+        },
+        {
+            "__ref": "ProductSizeOption:44"
+        },
+        {
+            "__ref": "ProductSizeOption:45"
+        },
+        {
+            "__ref": "ProductSizeOption:46"
+        },
+        {
+            "__ref": "ProductSizeOption:47"
+        },
+        {
+            "__ref": "ProductSizeOption:48"
+        },
+        {
+            "__ref": "ProductSizeOption:49"
+        },
+        {
+            "__ref": "ProductSizeOption:50"
+        },
+        {
+            "__ref": "ProductSizeOption:51"
+        },
+        {
+            "__ref": "ProductSizeOption:52"
+        },
+        {
+            "__ref": "ProductSizeOption:53"
+        },
+        {
+            "__ref": "ProductSizeOption:54"
+        },
+        {
+            "__ref": "ProductSizeOption:55"
+        },
+        {
+            "__ref": "ProductSizeOption:56"
+        },
+        {
+            "__ref": "ProductSizeOption:57"
+        },
+        {
+            "__ref": "ProductSizeOption:58"
+        },
+        {
+            "__ref": "ProductSizeOption:59"
+        },
+        {
+            "__ref": "ProductSizeOption:60"
+        },
+        {
+            "__ref": "ProductSizeOption:61"
+        },
+        {
+            "__ref": "ProductSizeOption:62"
+        },
+        {
+            "__ref": "ProductSizeOption:63"
+        },
+        {
+            "__ref": "ProductSizeOption:64"
+        },
+        {
+            "__ref": "ProductSizeOption:65"
+        },
+        {
+            "__ref": "ProductSizeOption:66"
+        },
+        {
+            "__ref": "ProductSizeOption:67"
+        },
+        {
+            "__ref": "ProductSizeOption:68"
+        },
+        {
+            "__ref": "ProductSizeOption:69"
+        },
+        {
+            "__ref": "ProductSizeOption:70"
+        },
+        {
+            "__ref": "ProductSizeOption:71"
+        },
+        {
+            "__ref": "ProductSizeOption:72"
+        },
+        {
+            "__ref": "ProductSizeOption:73"
+        },
+        {
+            "__ref": "ProductSizeOption:74"
+        },
+        {
+            "__ref": "ProductSizeOption:75"
+        },
+        {
+            "__ref": "ProductSizeOption:76"
+        },
+        {
+            "__ref": "ProductSizeOption:77"
+        },
+        {"__ref": "ProductSizeOption:78"
+    },
+    {
+        "__ref": "ProductSizeOption:79"
+    },
+    {
+        "__ref": "ProductSizeOption:80"
+    },
+    {
+        "__ref": "ProductSizeOption:81"
+    },
+    {
+        "__ref": "ProductSizeOption:82"
+    },
+    {
+        "__ref": "ProductSizeOption:83"
+    },
+    {
+        "__ref": "ProductSizeOption:84"
+    }
+    ]
+  }
+}
